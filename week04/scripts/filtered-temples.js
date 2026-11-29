@@ -82,9 +82,9 @@ function displayTemples(templeList) {
   templeContainer.innerHTML = templeList.map((temple) => `
     <article class="temple-card">
     <h3>${temple.templeName}</h3>
-    <p><strong> Location:</strong>${temple.location}</p>
-    <p><strong> Dedicated:</strong>${temple.dedicated}</p>
-    <p><strong>Area:</strong> ${temple.area.toLocaleString("en-US")} sq ft</p>
+    <p><strong> Location: </strong>${temple.location}</p>
+    <p><strong> Dedicated: </strong>${temple.dedicated}</p>
+    <p><strong>Area: </strong> ${temple.area.toLocaleString("en-US")} sq ft</p>
       <img
         src="${temple.imageUrl}"
         alt="${temple.templeName} Temple"
