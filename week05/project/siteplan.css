@@ -53,12 +53,10 @@ body {
 }
 
 .brand-mark {
-  width: 42px;
-  fill: none;
-  stroke: var(--gold);
-  stroke-width: 3;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  display: block;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
 }
 
 .site-header h1 {

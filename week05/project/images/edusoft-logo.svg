@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">EduSoft Worldwide symbol</title>
+  <desc id="desc">A gold compass above a teal square surrounding a navy computer processor.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Compass -->
+    <path d="M80 16 37 126M80 16l43 110" stroke="#F2B544" stroke-width="7"/>
+    <circle cx="80" cy="16" r="8" fill="#F2B544" stroke="#F2B544" stroke-width="3"/>
+    <path d="m37 126-3 12 11-6M123 126l3 12-11-6" stroke="#F2B544" stroke-width="5"/>
+    <!-- Square -->
+    <path d="M48 94v43h64V94M48 112h15M97 112h15" stroke="#087E83" stroke-width="6"/>
+    <!-- Processor -->
+    <rect x="62" y="65" width="36" height="36" rx="5" fill="#17324D" stroke="#17324D" stroke-width="3"/>
+    <rect x="70" y="73" width="20" height="20" rx="2" stroke="#F5F7F8" stroke-width="2.5"/>
+    <path d="M70 82h20M80 73v20" stroke="#F2B544" stroke-width="2"/>
+    <!-- Processor pins -->
+    <path d="M70 59v6m10-6v6m10-6v6M70 101v6m10-6v6m10-6v6M56 73h6m-6 10h6m-6 10h6m36-20h6m-6 10h6m-6 10h6" stroke="#17324D" stroke-width="3"/>
+  </g>
+</svg>
