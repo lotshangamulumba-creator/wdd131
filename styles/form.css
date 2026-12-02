@@ -1,0 +1,137 @@
+:root {
+  --navy: #17324d;
+  --teal: #087e83;
+  --gold: #f2b544;
+  --paper: #f5f7f8;
+  --white: #ffffff;
+  --ink: #243746;
+  --line: #d6e0e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  padding: 1.5rem 1rem;
+  background: var(--navy);
+  color: var(--white);
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+main {
+  flex: 1;
+  width: min(100% - 2rem, 640px);
+  margin: 2rem auto;
+}
+
+form {
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+  box-shadow: 0 5px 16px rgba(23, 50, 77, 0.12);
+}
+
+.form-group {
+  margin: 0 0 1.25rem;
+}
+
+.form-group > label,
+legend {
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.form-group > input[type="date"],
+.form-group > input[type="text"],
+.form-group select,
+.form-group textarea {
+  display: block;
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #9aabb6;
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+
+fieldset.form-group {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.rating-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.rating-options label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+fieldset.form-group > label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.6rem 0;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: var(--teal);
+}
+
+input[type="submit"] {
+  padding: 0.8rem 1.2rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--teal);
+  color: var(--white);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background: var(--navy);
+}
+
+footer {
+  padding: 1rem;
+  background: var(--navy);
+  color: var(--white);
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  form {
+    padding: 1rem;
+  }
+
+  .rating-options {
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+}
