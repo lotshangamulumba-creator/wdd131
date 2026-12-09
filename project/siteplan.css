@@ -33,29 +33,83 @@ body {
 
 .brand {
   display: flex;
+  min-height: 82px;
+  flex-direction: column;
   align-items: center;
-  gap: 0.7rem;
-  font-weight: 700;
+  justify-content: center;
+  width: max-content;
+  max-width: 100%;
+  padding: 0.63rem 0.99rem;
+  border: 1px solid var(--white);
+  background: #000000;
+  color: var(--white);
+  font-family: Georgia, "Times New Roman", serif;
+  text-decoration: none;
 }
 
-.brand > span,
+.brand-name,
+.brand-subtitle {
+  font-family: inherit;
+  line-height: 1;
+}
+
+.brand-name {
+  padding: 0.08em 0.2em;
+  border-bottom: 2px solid var(--white);
+  color: var(--white);
+  font-size: clamp(1.35rem, 3.6vw, 1.71rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.site-header.is-visible .brand-name {
+  animation: monpilot-bulb-pulse 3s ease-in-out infinite;
+}
+
+@keyframes monpilot-bulb-pulse {
+  0%, 100% {
+    text-shadow: 0 0 0 rgba(255, 255, 255, 0);
+  }
+
+  12% {
+    text-shadow: 0 0 5px #ffffff, 0 0 16px #ffffff, 0 0 34px rgba(255, 255, 255, 0.95);
+  }
+
+  50% {
+    text-shadow: 0 0 3px rgba(255, 255, 255, 0.85), 0 0 12px rgba(255, 255, 255, 0.55);
+  }
+
+  68% {
+    text-shadow: 0 0 0 rgba(255, 255, 255, 0);
+  }
+
+  84% {
+    text-shadow: 0 0 6px #ffffff, 0 0 18px #ffffff, 0 0 38px rgba(255, 255, 255, 0.95);
+  }
+
+}
+
+.brand-subtitle {
+  margin-top: 0.4rem;
+  color: var(--white);
+  font-size: clamp(0.63rem, 1.8vw, 0.81rem);
+  letter-spacing: 0.18em;
+}
+
 .site-header h1 {
   font-family: var(--heading-font);
 }
 
-.brand small {
-  display: block;
-  color: #b8e3df;
-  font-family: var(--body-font);
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+.brand:focus-visible {
+  outline: 3px solid var(--white);
+  outline-offset: 3px;
 }
 
 .brand-mark {
   display: block;
-  width: 56px;
-  height: 56px;
+  height: 68px;
+  width: auto;
+  max-width: 100%;
   object-fit: contain;
 }
 
@@ -90,15 +144,6 @@ main {
 .plan-section:hover {
   box-shadow: 0 8px 22px rgba(23, 50, 77, 0.16);
   transform: translateY(-2px);
-}
-
-.section-label {
-  margin: 0;
-  color: var(--teal);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .plan-section h2 {
@@ -171,9 +216,22 @@ main {
 }
 
 .type-heading {
+  font-family: var(--heading-font);
   color: var(--navy);
   font-size: 1.4rem;
   font-weight: 700;
+}
+
+.type-body {
+  color: var(--teal);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header.is-visible .brand-name {
+    animation: none;
+  }
 }
 
 /* Simple mobile and desktop wireframes */
