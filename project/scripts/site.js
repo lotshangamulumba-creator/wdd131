@@ -186,9 +186,7 @@ async function handleContactSubmit(event) {
       return;
     }
 
-    feedback.textContent = typeof result.message === "string" && result.message.trim()
-      ? result.message
-      : `Votre demande a bien été envoyée.`;
+    feedback.textContent = `Your inquiry has been sent successfully.`;
     feedback.setAttribute("role", "status");
     form.reset();
 
