@@ -4,12 +4,12 @@ const CONTACT_API_URL =
 const siteTranslations = {
   fr: {
     "title.home": "EduSoft Worldwide | Accueil",
-    "title.product": "Monpilot School ERP | EduSoft Worldwide",
+    "title.product": "MonPilot School ERP | EduSoft Worldwide",
     "title.about": "À propos et contact | EduSoft Worldwide",
     "title.references": "Références | EduSoft Worldwide",
     "title.siteplan": "EduSoft Worldwide | Plan du site",
-    "meta.home": "EduSoft Worldwide crée des outils numériques pour l’éducation, à commencer par Monpilot School ERP.",
-    "meta.product": "Découvrez comment Monpilot School ERP aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
+    "meta.home": "EduSoft Worldwide crée des outils numériques pour l’éducation, à commencer par MonPilot School ERP.",
+    "meta.product": "Découvrez comment MonPilot School ERP aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
     "meta.about": "Découvrez EduSoft Worldwide et contactez-nous au sujet des technologies éducatives.",
     "meta.references": "Références des contenus et médias utilisés sur le site EduSoft Worldwide.",
     "meta.siteplan": "Plan du site EduSoft Worldwide et de son produit Monpilot School ERP.",
@@ -26,33 +26,49 @@ const siteTranslations = {
     "language.label": "Choisir la langue",
     "language.fr": "Afficher le site en français",
     "language.en": "Afficher le site en anglais",
-    "home.eyebrow": "Les technologies éducatives par EduSoft Worldwide",
+    "home.eyebrow": "MonPilot School ERP pour les écoles d’Afrique francophone",
     "home.title": "Une gestion scolaire plus claire commence ici.",
-    "home.intro": "MonPilot School ERP aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
-    "home.explore": "Découvrir MonPilot School ERP",
-    "home.open": "Ouvrir MonPilot School ERP",
-    "home.features.title": "Des outils pour les dossiers scolaires essentiels",
-    "feature.students.title": "Informations sur les élèves",
-    "home.feature.students": "Centralisez les informations sur les élèves dans un système de gestion scolaire.",
-    "feature.grades.title": "Notes",
-    "home.feature.grades": "Gérez les notes parmi les dossiers scolaires de votre établissement.",
-    "feature.records.title": "Dossiers scolaires",
-    "home.feature.records": "Organisez les dossiers scolaires qui accompagnent le parcours des élèves.",
-    "home.cta.title": "Découvrez Monpilot School ERP",
-    "home.cta.body": "Découvrez le premier produit éducatif d’EduSoft Worldwide.",
-    "home.cta.link": "Voir les détails du produit",
-    "product.eyebrow": "Un produit EduSoft Worldwide",
-    "product.intro": "MonPilot aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
-    "product.open": "Ouvrir MonPilot School ERP",
-    "product.features.title": "Gérez les informations scolaires essentielles",
-    "product.search.label": "Rechercher dans les fonctionnalités",
-    "product.search.placeholder": "Par exemple, les notes",
-    "product.empty": "Aucun domaine ne correspond à votre recherche.",
-    "product.cta.title": "En savoir plus sur Monpilot",
-    "product.cta.body": "Contactez EduSoft Worldwide si vous avez des questions sur le produit.",
-    "product.cta.link": "À propos et contact",
+    "home.intro": "MonPilot aide les équipes éducatives à suivre les élèves, les résultats et les dossiers de leur établissement.",
+    "home.demo": "Demander une démo",
+    "home.open": "Ouvrir l’application",
+    "home.account.note": "Réservé aux écoles ayant déjà un compte MonPilot.",
+    "home.features.title": "Des tâches scolaires simplifiées au quotidien",
+    "home.feature.bulletins.title": "Préparez les bulletins en quelques minutes",
+    "home.feature.bulletins.body": "Retrouvez les résultats utiles sans reprendre les informations à plusieurs endroits.",
+    "home.feature.averages.title": "Calculez moyennes et classements automatiquement",
+    "home.feature.averages.body": "Les résultats sont calculés à partir des notes enregistrées.",
+    "home.feature.identity.title": "Affichez les couleurs et le logo de votre école",
+    "home.feature.identity.body": "Adaptez l’espace de travail à l’identité de votre établissement.",
+    "home.feature.backups.title": "Protégez le suivi avec des sauvegardes",
+    "home.feature.backups.body": "Gérez aussi les licences adaptées aux besoins de votre établissement.",
+    "product.eyebrow": "Un outil EduSoft Worldwide pour les écoles d’Afrique francophone",
+    "product.intro": "Organisez les informations scolaires et suivez les résultats de votre établissement depuis un seul espace.",
+    "product.open": "Ouvrir l’application",
+    "product.steps.title": "Comment ça marche",
+    "product.step.setup.title": "Configurez votre établissement",
+    "product.step.setup.body": "Ajoutez les classes et préparez les espaces de suivi de votre école.",
+    "product.step.records.title": "Enregistrez les informations",
+    "product.step.records.body": "Rassemblez les dossiers des élèves et les notes de chaque période.",
+    "product.step.results.title": "Consultez les résultats",
+    "product.step.results.body": "Préparez les bulletins et suivez les moyennes et classements calculés.",
+    "product.preview.title": "Aperçu de MonPilot School ERP",
+    "product.preview.dashboard": "Tableau de bord des élèves et des classes",
+    "product.preview.report": "Bulletin scolaire et résultats",
+    "product.preview.identity": "Personnalisation de l’identité de l’école",
+    "product.audience.title": "Pour qui ?",
+    "product.audience.owner.title": "Propriétaires d’école",
+    "product.audience.owner.body": "Gardez une vue d’ensemble des élèves et de l’activité de l’établissement.",
+    "product.audience.direction.title": "Direction",
+    "product.audience.direction.body": "Suivez les résultats et préparez les bulletins de l’école.",
+    "product.audience.secretariat.title": "Secrétariat",
+    "product.audience.secretariat.body": "Organisez les dossiers et les informations administratives des élèves.",
+    "product.audience.teacher.title": "Enseignants",
+    "product.audience.teacher.body": "Saisissez les notes et consultez les résultats de vos classes.",
+    "product.cta.title": "Parlons de votre établissement",
+    "product.cta.body": "Notre équipe peut vous aider à voir comment MonPilot s’intègre à votre organisation scolaire.",
+    "product.cta.link": "Contacter l’équipe",
     "about.title": "À propos d’EduSoft Worldwide",
-    "about.intro": "EduSoft Worldwide est une initiative logicielle consacrée aux technologies éducatives. Son premier produit, Monpilot School ERP, aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
+    "about.intro": "EduSoft Worldwide est une initiative logicielle consacrée aux technologies éducatives. Son premier produit, MonPilot School ERP, aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
     "about.mission.title": "La mission d’EduSoft Worldwide",
     "about.mission.body": "EduSoft Worldwide est une équipe qui conçoit des outils numériques pratiques pour aider les établissements à mieux gérer leur activité scolaire.",
     "about.team.title": "L’équipe EduSoft Worldwide",
@@ -71,7 +87,7 @@ const siteTranslations = {
     "about.team.james.role": "Chef de produit",
     "about.team.james.description": "Il accompagne le travail de l’équipe dans son rôle de chef de produit.",
     "about.contact.title": "Contacter EduSoft Worldwide",
-    "about.contact.intro": "Vous avez une question sur Monpilot ou les technologies éducatives pour votre établissement ? Décrivez votre demande dans le formulaire ci-dessous.",
+    "about.contact.intro": "Vous avez une question sur MonPilot ou les technologies éducatives pour votre établissement ? Décrivez votre demande dans le formulaire ci-dessous.",
     "form.name": "Votre nom",
     "form.name.placeholder": "Saisissez votre nom",
     "form.email": "Adresse e-mail",
@@ -162,12 +178,12 @@ const siteTranslations = {
   },
   en: {
     "title.home": "EduSoft Worldwide | Home",
-    "title.product": "Monpilot School ERP | EduSoft Worldwide",
+    "title.product": "MonPilot School ERP | EduSoft Worldwide",
     "title.about": "About and Contact | EduSoft Worldwide",
     "title.references": "References | EduSoft Worldwide",
     "title.siteplan": "EduSoft Worldwide | Site Plan",
-    "meta.home": "EduSoft Worldwide creates digital tools for education, beginning with Monpilot School ERP.",
-    "meta.product": "Learn how Monpilot School ERP helps schools organize student information, grades, and academic records.",
+    "meta.home": "EduSoft Worldwide creates digital tools for education, beginning with MonPilot School ERP.",
+    "meta.product": "Learn how MonPilot School ERP helps schools organize student information, grades, and academic records.",
     "meta.about": "Learn about EduSoft Worldwide and get in touch about education technology.",
     "meta.references": "References for content and media used on the EduSoft Worldwide website.",
     "meta.siteplan": "EduSoft Worldwide website plan and its Monpilot School ERP product.",
@@ -184,33 +200,49 @@ const siteTranslations = {
     "language.label": "Choose language",
     "language.fr": "Display the website in French",
     "language.en": "Display the website in English",
-    "home.eyebrow": "Education technology by EduSoft Worldwide",
+    "home.eyebrow": "MonPilot School ERP for French-speaking African schools",
     "home.title": "Clearer school management starts here.",
-    "home.intro": "MonPilot School ERP helps schools organize student information, grades, and academic records.",
-    "home.explore": "Explore MonPilot School ERP",
-    "home.open": "Open MonPilot School ERP",
-    "home.features.title": "Tools for essential school records",
-    "feature.students.title": "Student information",
-    "home.feature.students": "Keep student information organized in one school management system.",
-    "feature.grades.title": "Grades",
-    "home.feature.grades": "Manage grades as part of your school's academic records.",
-    "feature.records.title": "Academic records",
-    "home.feature.records": "Organize the academic records schools use to support their students.",
-    "home.cta.title": "Discover Monpilot School ERP",
-    "home.cta.body": "Learn more about the first education product from EduSoft Worldwide.",
-    "home.cta.link": "View product details",
-    "product.eyebrow": "An EduSoft Worldwide product",
-    "product.intro": "MonPilot helps schools organize student information, grades, and academic records.",
-    "product.open": "Open MonPilot School ERP",
-    "product.features.title": "Manage essential academic information",
-    "product.search.label": "Search product areas",
-    "product.search.placeholder": "For example, grades",
-    "product.empty": "No product areas match your search.",
-    "product.cta.title": "Learn more about Monpilot",
-    "product.cta.body": "Contact EduSoft Worldwide with questions about the product.",
-    "product.cta.link": "About and Contact",
+    "home.intro": "MonPilot helps school teams keep track of students, results, and school records.",
+    "home.demo": "Request a demo",
+    "home.open": "Open the application",
+    "home.account.note": "For schools that already have a MonPilot account.",
+    "home.features.title": "Simpler school tasks, every day",
+    "home.feature.bulletins.title": "Prepare report cards in minutes",
+    "home.feature.bulletins.body": "Find the results you need without re-entering information in multiple places.",
+    "home.feature.averages.title": "Calculate averages and rankings automatically",
+    "home.feature.averages.body": "Results are calculated from the grades entered.",
+    "home.feature.identity.title": "Show your school colors and logo",
+    "home.feature.identity.body": "Adapt the workspace to your school's identity.",
+    "home.feature.backups.title": "Protect school records with backups",
+    "home.feature.backups.body": "Manage licenses suited to your school's needs.",
+    "product.eyebrow": "An EduSoft Worldwide tool for French-speaking African schools",
+    "product.intro": "Organize school information and track your school's results from one place.",
+    "product.open": "Open the application",
+    "product.steps.title": "How it works",
+    "product.step.setup.title": "Set up your school",
+    "product.step.setup.body": "Add classes and prepare your school's tracking spaces.",
+    "product.step.records.title": "Record school information",
+    "product.step.records.body": "Bring together student records and grades for each term.",
+    "product.step.results.title": "Review the results",
+    "product.step.results.body": "Prepare report cards and track calculated averages and rankings.",
+    "product.preview.title": "A look at MonPilot School ERP",
+    "product.preview.dashboard": "Student and class dashboard",
+    "product.preview.report": "School report card and results",
+    "product.preview.identity": "School identity customization",
+    "product.audience.title": "Who is it for?",
+    "product.audience.owner.title": "School owners",
+    "product.audience.owner.body": "Keep an overview of students and school activity.",
+    "product.audience.direction.title": "School leadership",
+    "product.audience.direction.body": "Track results and prepare school report cards.",
+    "product.audience.secretariat.title": "School secretaries",
+    "product.audience.secretariat.body": "Organize student records and administrative information.",
+    "product.audience.teacher.title": "Teachers",
+    "product.audience.teacher.body": "Enter grades and review class results.",
+    "product.cta.title": "Let's talk about your school",
+    "product.cta.body": "Our team can help you see how MonPilot fits into your school's work.",
+    "product.cta.link": "Contact the team",
     "about.title": "About EduSoft Worldwide",
-    "about.intro": "EduSoft Worldwide is a software initiative focused on education technology. Its first product, Monpilot School ERP, helps schools organize student information, grades, and academic records.",
+    "about.intro": "EduSoft Worldwide is a software initiative focused on education technology. Its first product, MonPilot School ERP, helps schools organize student information, grades, and academic records.",
     "about.mission.title": "The mission of EduSoft Worldwide",
     "about.mission.body": "EduSoft Worldwide is a team building practical digital tools that help schools manage their day-to-day academic work.",
     "about.team.title": "The EduSoft Worldwide team",
@@ -229,7 +261,7 @@ const siteTranslations = {
     "about.team.james.role": "Product Manager",
     "about.team.james.description": "He supports the team's work in his role as Product Manager.",
     "about.contact.title": "Contact EduSoft Worldwide",
-    "about.contact.intro": "Have a question about Monpilot or education technology for your school? Tell us what you would like to know using the form below.",
+    "about.contact.intro": "Have a question about MonPilot or education technology for your school? Tell us what you would like to know using the form below.",
     "form.name": "Your name",
     "form.name.placeholder": "Enter your name",
     "form.email": "Email address",
@@ -424,9 +456,6 @@ function applyLanguage(language, persist = true) {
     }
   }
 
-  if (featureSearch) {
-    filterFeatures();
-  }
 }
 
 try {
@@ -436,47 +465,6 @@ try {
   }
 } catch (error) {
   currentLanguage = "fr";
-}
-
-const featureSearch = document.querySelector("#feature-search");
-const productFeatureKeys = [
-  { title: "feature.students.title", description: "home.feature.students" },
-  { title: "feature.grades.title", description: "home.feature.grades" },
-  { title: "feature.records.title", description: "home.feature.records" }
-];
-
-function renderFeatures(featuresToDisplay) {
-  const featureList = document.querySelector("#feature-list");
-
-  if (!featureList) {
-    return;
-  }
-
-  if (featuresToDisplay.length === 0) {
-    featureList.innerHTML =
-      `<p class="empty-state">${translate("product.empty")}</p>`;
-    return;
-  }
-
-  featureList.innerHTML = featuresToDisplay.map((feature) => `
-    <article class="feature-card">
-      <h3>${translate(feature.title)}</h3>
-      <p>${translate(feature.description)}</p>
-    </article>
-  `).join("");
-}
-
-function filterFeatures() {
-  const searchInput = document.querySelector("#feature-search");
-  const searchTerm = searchInput.value.trim().toLowerCase();
-
-  const matchingFeatures = productFeatureKeys.filter((feature) =>
-    `${translate(feature.title)} ${translate(feature.description)}`
-      .toLowerCase()
-      .includes(searchTerm)
-  );
-
-  renderFeatures(matchingFeatures);
 }
 
 function getRetryAfterMessage(retryAfter) {
@@ -548,11 +536,6 @@ if (menuToggle && primaryNavigation) {
   } else if (typeof desktopNavigation.addListener === "function") {
     desktopNavigation.addListener(closeMenuOnDesktop);
   }
-}
-
-if (featureSearch) {
-  renderFeatures(productFeatureKeys);
-  featureSearch.addEventListener("input", filterFeatures);
 }
 
 async function handleContactSubmit(event) {
