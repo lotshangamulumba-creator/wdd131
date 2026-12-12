@@ -404,6 +404,13 @@ button:disabled {
   grid-column: 1 / -1;
 }
 
+.feature-grid {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
 .how-it-works,
 .product-preview,
 .product-audience {
@@ -463,12 +470,6 @@ button:disabled {
 .product-cta {
   margin-top: 2rem;
   border-left: 1px solid var(--gold);
-}
-
-.references-section a {
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
 }
 
 .team-section {
@@ -888,7 +889,7 @@ textarea {
 
 }
 
-@media (max-width: 620px) {
+@media (max-width: 600px) {
   .team-grid {
     grid-template-columns: 1fr;
   }
@@ -915,7 +916,7 @@ textarea {
 
 @media (max-width: 359px) {
   .container {
-    width: calc(100% - 1.25rem);
+    width: calc(100% - 1rem);
   }
 
   .brand {
@@ -979,12 +980,82 @@ textarea {
     filter: grayscale(1) contrast(0.92) sepia(0.16);
   }
 }
-.feature-grid {
-  grid-column: 1 / -1;
-}
 
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1rem;
+@media (max-width: 600px) {
+  .container {
+    width: calc(100% - 1rem);
+  }
+
+  .features,
+  .how-it-works,
+  .product-preview,
+  .product-audience,
+  .team-section {
+    margin-block: 1.25rem;
+  }
+
+  .feature-grid,
+  .step-grid,
+  .audience-grid,
+  .preview-grid,
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .feature-grid .feature-card,
+  .step-grid .feature-card,
+  .audience-grid .feature-card,
+  .preview-grid .feature-card {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    padding: 0.75rem;
+  }
+
+  .feature-grid .feature-card h3,
+  .step-grid .feature-card h3,
+  .audience-grid .feature-card h3,
+  .preview-grid .feature-card h3 {
+    font-size: 1rem;
+  }
+
+  .team-section {
+    padding: 0.75rem;
+  }
+
+  .team-heading {
+    margin-bottom: 1rem;
+  }
+
+  .team-grid {
+    gap: 0.65rem;
+  }
+
+  .team-member {
+    padding: 0.6rem;
+  }
+
+  .team-member-profile {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 0.45rem;
+  }
+
+  .team-member-profile img,
+  .team-avatar {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+
+  .team-member-content {
+    text-align: center;
+  }
+
+  .team-member h3 {
+    font-size: 1rem;
+  }
+
+  .team-role {
+    font-size: 0.8rem;
+  }
 }
