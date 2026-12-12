@@ -326,6 +326,49 @@ footer {
 }
 
 @media (max-width: 650px) {
+  .site-header {
+    padding: 1.25rem;
+  }
+
+  .site-header .language-switch {
+    float: none;
+    justify-content: flex-start;
+    margin-bottom: 1rem;
+  }
+
+  .site-header h1 {
+    margin-top: 1.5rem;
+    font-size: clamp(1.9rem, 8vw, 2.6rem);
+    overflow-wrap: anywhere;
+  }
+
+  .intro {
+    font-size: 0.98rem;
+  }
+
+  main {
+    margin-block: 1.25rem 2rem;
+    padding-inline: 0.75rem;
+  }
+
+  .plan-section {
+    padding: 1rem;
+  }
+
+  .plan-section h2 {
+    font-size: 1.35rem;
+    overflow-wrap: anywhere;
+  }
+
+  .swatches {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr));
+  }
+
+  .swatch {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
   .wireframe-grid {
     grid-template-columns: 1fr;
   }
@@ -336,5 +379,28 @@ footer {
 
   .wf-row {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 359px) {
+  .site-header {
+    padding-inline: 0.75rem;
+  }
+
+  .site-header .brand {
+    padding-inline: 0.7rem;
+  }
+
+  main {
+    padding-inline: 0.625rem;
+  }
+
+  .plan-section {
+    padding: 0.85rem;
+  }
+
+  .wireframe {
+    font-size: 0.8rem;
+    overflow-wrap: anywhere;
   }
 }
