@@ -562,6 +562,15 @@ button:disabled {
   line-height: 1.45;
 }
 
+.team-phone a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--navy);
+  font-weight: 700;
+  text-underline-offset: 0.15em;
+}
+
 .team-photo-note {
   margin: 0.95rem 0 0;
   color: var(--navy);
