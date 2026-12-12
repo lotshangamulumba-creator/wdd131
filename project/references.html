@@ -14,15 +14,21 @@
 <body data-page="references">
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="https://school-manager-system-production.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Monpilot School ERP dans un nouvel onglet" data-i18n-aria="brand.aria">
-        <span class="brand-name">MONPILOT</span>
-        <span class="brand-subtitle">SCHOOL ERP</span>
+      <a class="brand" href="index.html" aria-label="Accueil EduSoft Worldwide" data-i18n-aria="brand.aria">
+        <span class="brand-name">EduSoft</span>
+        <span class="brand-subtitle">WORLDWIDE</span>
       </a>
-      <nav aria-label="Navigation principale" data-i18n-aria="nav.aria">
+      <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Ouvrir le menu principal" data-i18n-menu-open="nav.menu.open" data-i18n-menu-close="nav.menu.close">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span data-i18n="nav.menu">Menu</span>
+      </button>
+      <nav id="site-navigation" aria-label="Navigation principale" data-i18n-aria="nav.aria">
         <ul>
           <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
           <li><a href="monpilot.html" data-i18n="nav.product">Monpilot School ERP</a></li>
-          <li><a href="about.html" data-i18n="nav.contact">À propos / Contact</a></li>
+          <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="references.html" aria-current="page" data-i18n="nav.references">Références</a></li>
+          <li><a class="nav-contact" href="about.html#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </nav>
       <div class="language-switch" role="group" aria-label="Choisir la langue" data-i18n-aria="language.label" hidden>
@@ -34,7 +40,7 @@
 
   <main class="container">
     <h1 data-i18n="references.title">Références</h1>
-      <section aria-labelledby="font-references">
+      <section class="references-section" aria-labelledby="font-references">
   <h2 id="font-references" data-i18n="references.typography">Typographie</h2>
   <ul>
     <li>
@@ -56,30 +62,6 @@
   </ul>
 </section>
 
-<section aria-labelledby="original-work">
-  <h2 id="original-work" data-i18n="references.original.title">Création originale</h2>
-  <p data-i18n="references.original.body">L’image du logo BYU-Idaho a été fournie pour ce projet.</p>
-</section>
-
-<section aria-labelledby="team-photo-references">
-  <h2 id="team-photo-references" data-i18n="references.team.title">Visuels temporaires de l’équipe</h2>
-  <p data-i18n="references.team.note">
-    Ces trois images de stock sont provisoires et ne sont pas les portraits des membres nommés.
-    Elles ont été téléchargées depuis Unsplash puis optimisées localement.
-  </p>
-  <ul>
-    <li>
-      <a href="https://images.unsplash.com/photo-1500648767791-00dcc994a43e" target="_blank" rel="noopener noreferrer" data-i18n="references.team.cofounder">Portrait temporaire de la carte Mulumba Tigana — Unsplash</a>
-    </li>
-    <li>
-      <a href="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2" target="_blank" rel="noopener noreferrer" data-i18n="references.team.raphael">Portrait temporaire de la carte Raphael Mulumba — Unsplash</a>
-    </li>
-    <li>
-      <a href="https://images.unsplash.com/photo-1494790108377-be9c29b29330" target="_blank" rel="noopener noreferrer" data-i18n="references.team.james">Portrait temporaire de la carte James Mofelendza — Unsplash</a>
-    </li>
-  </ul>
-  <p><span data-i18n="references.team.license">Utilisation selon la </span><a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer" data-i18n="references.team.license.link">licence Unsplash</a>.</p>
-</section>
   </main>
 
   <footer class="site-footer">

@@ -135,6 +135,42 @@ h1 {
   max-width: 100%;
 }
 
+.menu-toggle {
+  display: none;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.6rem;
+  border: 1px solid var(--white);
+}
+
+.menu-icon,
+.menu-icon::before,
+.menu-icon::after {
+  display: block;
+  width: 1.1rem;
+  height: 2px;
+  background: currentColor;
+}
+
+.menu-icon {
+  position: relative;
+}
+
+.menu-icon::before,
+.menu-icon::after {
+  position: absolute;
+  left: 0;
+  content: "";
+}
+
+.menu-icon::before {
+  top: -6px;
+}
+
+.menu-icon::after {
+  top: 6px;
+}
+
 .site-header nav ul {
   display: flex;
   align-items: center;
@@ -182,6 +218,12 @@ h1 {
 .site-header nav a[aria-current="page"]:hover {
   border-color: var(--white);
   background-color: var(--white);
+}
+
+.site-header nav .nav-contact {
+  border-color: var(--gold);
+  background-color: var(--gold);
+  color: var(--navy);
 }
 
 .site-header nav a:active {
@@ -341,7 +383,14 @@ button:disabled {
 .home-cta,
 .product-cta {
   margin-top: 2rem;
-  border-left: 5px solid var(--gold);
+  border-left: 1px solid var(--gold);
+}
+
+.home-cta a:not(.button),
+.references-section a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
 }
 
 .team-section {
@@ -408,6 +457,19 @@ button:disabled {
     transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
     filter 220ms ease,
     box-shadow 220ms ease;
+}
+
+.team-avatar {
+  display: grid;
+  width: 8.25rem;
+  height: 8.25rem;
+  place-items: center;
+  border: 2px solid var(--navy);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--navy);
+  font-size: 1.8rem;
+  font-weight: 700;
 }
 
 .team-member-profile img.is-emphasized {
@@ -500,13 +562,24 @@ textarea {
 
 @media (max-width: 700px) {
   .site-header .container {
-    align-items: flex-start;
-    flex-direction: column;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
     gap: 0.85rem;
   }
 
+  .menu-toggle {
+    display: inline-flex;
+    margin-left: auto;
+  }
+
   .site-header nav {
+    display: none;
     width: 100%;
+  }
+
+  .site-header nav.is-open {
+    display: block;
   }
 
   .language-switch {
@@ -515,7 +588,7 @@ textarea {
 
   .site-header nav ul {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: 0.4rem;
   }
 
@@ -606,6 +679,11 @@ textarea {
     width: 6.75rem;
     height: 6.75rem;
   }
+
+  .team-avatar {
+    width: 6.75rem;
+    height: 6.75rem;
+  }
 }
 
 @media (max-width: 359px) {
@@ -650,9 +728,6 @@ textarea {
     text-align: center;
   }
 
-  .team-photo-note {
-    text-align: center;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

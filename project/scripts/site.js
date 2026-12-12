@@ -13,19 +13,24 @@ const siteTranslations = {
     "meta.about": "Découvrez EduSoft Worldwide et contactez-nous au sujet des technologies éducatives.",
     "meta.references": "Références des contenus et médias utilisés sur le site EduSoft Worldwide.",
     "meta.siteplan": "Plan du site EduSoft Worldwide et de son produit Monpilot School ERP.",
-    "brand.aria": "Ouvrir Monpilot School ERP dans un nouvel onglet",
+    "brand.aria": "Accueil EduSoft Worldwide",
     "nav.aria": "Navigation principale",
     "nav.home": "Accueil",
-    "nav.product": "Monpilot School ERP",
-    "nav.contact": "À propos / Contact",
+    "nav.product": "MonPilot School ERP",
+    "nav.about": "À propos",
+    "nav.references": "Références",
+    "nav.contact": "Contact",
+    "nav.menu": "Menu",
+    "nav.menu.open": "Ouvrir le menu principal",
+    "nav.menu.close": "Fermer le menu principal",
     "language.label": "Choisir la langue",
     "language.fr": "Afficher le site en français",
     "language.en": "Afficher le site en anglais",
     "home.eyebrow": "Les technologies éducatives par EduSoft Worldwide",
     "home.title": "Une gestion scolaire plus claire commence ici.",
-    "home.intro": "Monpilot School ERP aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
-    "home.explore": "Découvrir Monpilot School ERP",
-    "home.open": "Ouvrir Monpilot School ERP",
+    "home.intro": "MonPilot School ERP aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
+    "home.explore": "Découvrir MonPilot School ERP",
+    "home.open": "Ouvrir MonPilot School ERP",
     "home.features.title": "Des outils pour les dossiers scolaires essentiels",
     "feature.students.title": "Informations sur les élèves",
     "home.feature.students": "Centralisez les informations sur les élèves dans un système de gestion scolaire.",
@@ -37,8 +42,8 @@ const siteTranslations = {
     "home.cta.body": "Découvrez le premier produit éducatif d’EduSoft Worldwide.",
     "home.cta.link": "Voir les détails du produit",
     "product.eyebrow": "Un produit EduSoft Worldwide",
-    "product.intro": "Monpilot aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
-    "product.open": "Ouvrir Monpilot School ERP",
+    "product.intro": "MonPilot aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
+    "product.open": "Ouvrir MonPilot School ERP",
     "product.features.title": "Gérez les informations scolaires essentielles",
     "product.search.label": "Rechercher dans les fonctionnalités",
     "product.search.placeholder": "Par exemple, les notes",
@@ -49,26 +54,22 @@ const siteTranslations = {
     "about.title": "À propos d’EduSoft Worldwide",
     "about.intro": "EduSoft Worldwide est une initiative logicielle consacrée aux technologies éducatives. Son premier produit, Monpilot School ERP, aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
     "about.mission.title": "La mission d’EduSoft Worldwide",
-    "about.mission.body": "EduSoft Worldwide est mon initiative personnelle dans le domaine des technologies éducatives. Je développe Monpilot School ERP pour aider les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires. Mon objectif est de créer des outils numériques pratiques qui améliorent la gestion de l’éducation dans mon pays.",
+    "about.mission.body": "EduSoft Worldwide est une équipe qui conçoit des outils numériques pratiques pour aider les établissements à mieux gérer leur activité scolaire.",
     "about.team.title": "L’équipe EduSoft Worldwide",
-    "about.team.intro": "Découvrez les personnes derrière le projet. Les trois photos d’équipe temporaires proviennent d’Unsplash; elles sont illustratives et ne sont pas les portraits de Mulumba Tigana, Raphael Mulumba ou James Mofelendza. Elles seront remplacées par les photos fournies.",
+    "about.team.intro": "Une équipe engagée pour des outils numériques utiles aux écoles d’Afrique francophone.",
     "about.team.founder.name": "Mulumba Justin Célestin Stéphane",
     "about.team.founder.role": "Fondateur · Développeur front-end et designer",
     "about.team.founder.description": "À la fondation d’EduSoft Worldwide, il contribue au projet par le développement front-end et le design.",
-    "about.team.founder.alt": "Portrait de Mulumba Justin Célestin Stéphane, fondateur d’EduSoft Worldwide.",
+    "about.team.founder.alt": "Portrait de Mulumba Justin Célestin Stéphane",
     "about.team.cofounder.name": "Mulumba Tigana",
     "about.team.cofounder.role": "Cofondateur · Développeur full-stack",
     "about.team.cofounder.description": "Comme cofondateur, il contribue au projet avec son expertise de développeur full-stack.",
-    "about.team.cofounder.alt": "Portrait temporaire d’Unsplash, sans lien avec l’identité de Mulumba Tigana.",
     "about.team.raphael.name": "Raphael Mulumba",
     "about.team.raphael.role": "Développeur full-stack",
     "about.team.raphael.description": "Il contribue à l’équipe dans son rôle de développeur full-stack.",
-    "about.team.raphael.alt": "Portrait temporaire d’Unsplash, sans lien avec l’identité de Raphael Mulumba.",
     "about.team.james.name": "James Mofelendza",
     "about.team.james.role": "Chef de produit",
     "about.team.james.description": "Il accompagne le travail de l’équipe dans son rôle de chef de produit.",
-    "about.team.james.alt": "Portrait temporaire d’Unsplash, sans lien avec l’identité de James Mofelendza.",
-    "about.team.photo.note": "Portrait provisoire — sera remplacé par la photo fournie.",
     "about.contact.title": "Contacter EduSoft Worldwide",
     "about.contact.intro": "Vous avez une question sur Monpilot ou les technologies éducatives pour votre établissement ? Décrivez votre demande dans le formulaire ci-dessous.",
     "form.name": "Votre nom",
@@ -118,15 +119,6 @@ const siteTranslations = {
     "references.typography": "Typographie",
     "references.font.fraunces": " — Utilisée pour le nom de marque et les titres principaux.",
     "references.font.sora": " — Utilisée pour le texte courant et la navigation.",
-    "references.original.title": "Création originale",
-    "references.original.body": "L’image du logo BYU-Idaho a été fournie pour ce projet.",
-    "references.team.title": "Visuels temporaires de l’équipe",
-    "references.team.note": "Ces trois images de stock sont provisoires et ne sont pas les portraits des membres nommés. Elles ont été téléchargées depuis Unsplash puis optimisées localement.",
-    "references.team.cofounder": "Portrait temporaire de la carte Mulumba Tigana — Unsplash",
-    "references.team.raphael": "Portrait temporaire de la carte Raphael Mulumba — Unsplash",
-    "references.team.james": "Portrait temporaire de la carte James Mofelendza — Unsplash",
-    "references.team.license": "Utilisation selon la ",
-    "references.team.license.link": "licence Unsplash",
     "plan.title": "Des outils numériques pratiques pour l’éducation",
     "plan.intro": "EduSoft Worldwide présente des solutions logicielles pour l’éducation, à commencer par Monpilot School ERP, une plateforme de gestion des élèves, des notes et des dossiers scolaires.",
     "plan.name.title": "Nom du site",
@@ -179,19 +171,24 @@ const siteTranslations = {
     "meta.about": "Learn about EduSoft Worldwide and get in touch about education technology.",
     "meta.references": "References for content and media used on the EduSoft Worldwide website.",
     "meta.siteplan": "EduSoft Worldwide website plan and its Monpilot School ERP product.",
-    "brand.aria": "Open Monpilot School ERP in a new tab",
+    "brand.aria": "EduSoft Worldwide home",
     "nav.aria": "Main navigation",
     "nav.home": "Home",
-    "nav.product": "Monpilot School ERP",
-    "nav.contact": "About / Contact",
+    "nav.product": "MonPilot School ERP",
+    "nav.about": "About",
+    "nav.references": "References",
+    "nav.contact": "Contact",
+    "nav.menu": "Menu",
+    "nav.menu.open": "Open the main menu",
+    "nav.menu.close": "Close the main menu",
     "language.label": "Choose language",
     "language.fr": "Display the website in French",
     "language.en": "Display the website in English",
     "home.eyebrow": "Education technology by EduSoft Worldwide",
     "home.title": "Clearer school management starts here.",
-    "home.intro": "Monpilot School ERP helps schools organize student information, grades, and academic records.",
-    "home.explore": "Explore Monpilot School ERP",
-    "home.open": "Open Monpilot School ERP",
+    "home.intro": "MonPilot School ERP helps schools organize student information, grades, and academic records.",
+    "home.explore": "Explore MonPilot School ERP",
+    "home.open": "Open MonPilot School ERP",
     "home.features.title": "Tools for essential school records",
     "feature.students.title": "Student information",
     "home.feature.students": "Keep student information organized in one school management system.",
@@ -203,8 +200,8 @@ const siteTranslations = {
     "home.cta.body": "Learn more about the first education product from EduSoft Worldwide.",
     "home.cta.link": "View product details",
     "product.eyebrow": "An EduSoft Worldwide product",
-    "product.intro": "Monpilot helps schools organize student information, grades, and academic records.",
-    "product.open": "Open Monpilot School ERP",
+    "product.intro": "MonPilot helps schools organize student information, grades, and academic records.",
+    "product.open": "Open MonPilot School ERP",
     "product.features.title": "Manage essential academic information",
     "product.search.label": "Search product areas",
     "product.search.placeholder": "For example, grades",
@@ -215,26 +212,22 @@ const siteTranslations = {
     "about.title": "About EduSoft Worldwide",
     "about.intro": "EduSoft Worldwide is a software initiative focused on education technology. Its first product, Monpilot School ERP, helps schools organize student information, grades, and academic records.",
     "about.mission.title": "The mission of EduSoft Worldwide",
-    "about.mission.body": "EduSoft Worldwide is my personal initiative in educational technology. I am developing Monpilot School ERP to help schools organize student information, grades, and academic records. My goal is to build practical digital tools that improve education management in my country.",
+    "about.mission.body": "EduSoft Worldwide is a team building practical digital tools that help schools manage their day-to-day academic work.",
     "about.team.title": "The EduSoft Worldwide team",
-    "about.team.intro": "Meet the people behind the project. The three temporary team photos come from Unsplash; they are illustrative and are not portraits of Mulumba Tigana, Raphael Mulumba, or James Mofelendza. They will be replaced with the provided photos.",
+    "about.team.intro": "A team committed to creating useful digital tools for schools across French-speaking Africa.",
     "about.team.founder.name": "Mulumba Justin Célestin Stéphane",
     "about.team.founder.role": "Founder · Front-end developer and designer",
     "about.team.founder.description": "As EduSoft Worldwide's founder, he contributes to the project through front-end development and design.",
-    "about.team.founder.alt": "Portrait of Mulumba Justin Célestin Stéphane, founder of EduSoft Worldwide.",
+    "about.team.founder.alt": "Portrait of Mulumba Justin Célestin Stéphane",
     "about.team.cofounder.name": "Mulumba Tigana",
     "about.team.cofounder.role": "Co-founder · Full-stack developer",
     "about.team.cofounder.description": "As co-founder, he contributes to the project in his role as a full-stack developer.",
-    "about.team.cofounder.alt": "Temporary Unsplash portrait; not a photograph of Mulumba Tigana.",
     "about.team.raphael.name": "Raphael Mulumba",
     "about.team.raphael.role": "Full-stack developer",
     "about.team.raphael.description": "He contributes to the team in his role as a full-stack developer.",
-    "about.team.raphael.alt": "Temporary Unsplash portrait; not a photograph of Raphael Mulumba.",
     "about.team.james.name": "James Mofelendza",
     "about.team.james.role": "Product Manager",
     "about.team.james.description": "He supports the team's work in his role as Product Manager.",
-    "about.team.james.alt": "Temporary Unsplash portrait; not a photograph of James Mofelendza.",
-    "about.team.photo.note": "Temporary portrait — will be replaced with the provided photo.",
     "about.contact.title": "Contact EduSoft Worldwide",
     "about.contact.intro": "Have a question about Monpilot or education technology for your school? Tell us what you would like to know using the form below.",
     "form.name": "Your name",
@@ -284,15 +277,6 @@ const siteTranslations = {
     "references.typography": "Typography",
     "references.font.fraunces": " — Used for the brand name and main page titles.",
     "references.font.sora": " — Used for body text and navigation.",
-    "references.original.title": "Original Work",
-    "references.original.body": "The BYU-Idaho logo image was supplied for this project.",
-    "references.team.title": "Temporary team images",
-    "references.team.note": "These three stock images are temporary and are not portraits of the named team members. They were downloaded from Unsplash and optimized locally.",
-    "references.team.cofounder": "Temporary portrait on the Mulumba Tigana card — Unsplash",
-    "references.team.raphael": "Temporary portrait on the Raphael Mulumba card — Unsplash",
-    "references.team.james": "Temporary portrait on the James Mofelendza card — Unsplash",
-    "references.team.license": "Used under the ",
-    "references.team.license.link": "Unsplash License",
     "plan.title": "Practical Digital Tools for Education",
     "plan.intro": "EduSoft Worldwide presents software solutions for education, beginning with Monpilot School ERP, a platform for managing students, grades, and academic records.",
     "plan.name.title": "Site Name",
@@ -337,6 +321,22 @@ const siteTranslations = {
 };
 
 let currentLanguage = "fr";
+const menuToggle = document.querySelector(".menu-toggle");
+const primaryNavigation = document.querySelector("#site-navigation");
+
+function updateMenuLabel() {
+  if (!menuToggle) {
+    return;
+  }
+
+  const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+  const key = isOpen
+    ? menuToggle.dataset.i18nMenuClose
+    : menuToggle.dataset.i18nMenuOpen;
+  menuToggle.setAttribute("aria-label", translate(key));
+  menuToggle.querySelector("[data-i18n='nav.menu']").textContent =
+    translate(isOpen ? "nav.menu.close" : "nav.menu");
+}
 
 function translate(key, replacements = {}) {
   let message = siteTranslations[currentLanguage][key] || siteTranslations.fr[key] || key;
@@ -404,6 +404,7 @@ function applyLanguage(language, persist = true) {
       `${button.dataset.language === currentLanguage}`
     );
   });
+  updateMenuLabel();
 
   const feedback = document.querySelector("#form-feedback");
   if (feedback) {
@@ -510,6 +511,44 @@ document.querySelectorAll("[data-language]").forEach((button) => {
 });
 
 applyLanguage(currentLanguage, false);
+
+if (menuToggle && primaryNavigation) {
+  const setMenuOpen = (isOpen) => {
+    menuToggle.setAttribute("aria-expanded", `${isOpen}`);
+    primaryNavigation.classList.toggle("is-open", isOpen);
+    updateMenuLabel();
+  };
+
+  menuToggle.addEventListener("click", () => {
+    setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  primaryNavigation.addEventListener("click", (event) => {
+    if (event.target.closest("a")) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+      setMenuOpen(false);
+      menuToggle.focus();
+    }
+  });
+
+  const desktopNavigation = window.matchMedia("(min-width: 701px)");
+  const closeMenuOnDesktop = (event) => {
+    if (event.matches) {
+      setMenuOpen(false);
+    }
+  };
+
+  if (typeof desktopNavigation.addEventListener === "function") {
+    desktopNavigation.addEventListener("change", closeMenuOnDesktop);
+  } else if (typeof desktopNavigation.addListener === "function") {
+    desktopNavigation.addListener(closeMenuOnDesktop);
+  }
+}
 
 if (featureSearch) {
   renderFeatures(productFeatureKeys);
