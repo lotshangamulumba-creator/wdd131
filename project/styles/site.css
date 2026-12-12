@@ -253,43 +253,6 @@ h1 {
   outline-offset: 3px;
 }
 
-.language-switch {
-  display: inline-flex;
-  flex: 0 0 auto;
-  gap: 0.2rem;
-  padding: 0.2rem;
-  border: 1px solid rgba(255, 255, 255, 0.42);
-  border-radius: 999px;
-}
-
-.language-switch button {
-  min-width: 2.75rem;
-  min-height: 2.75rem;
-  padding: 0.45rem 0.65rem;
-  border: 1px solid transparent;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--white);
-  font-size: 0.8rem;
-  line-height: 1;
-  cursor: pointer;
-}
-
-.language-switch button:hover {
-  background: rgba(255, 255, 255, 0.14);
-}
-
-.language-switch button[aria-pressed="true"] {
-  background: var(--white);
-  color: var(--navy);
-  font-weight: 700;
-}
-
-.language-switch button:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 3px;
-}
-
 main {
   flex: 1;
   padding-block: 2rem 3rem;
@@ -903,10 +866,6 @@ textarea {
     display: block;
   }
 
-  .language-switch {
-    align-self: flex-start;
-  }
-
   .site-header nav ul {
     display: grid;
     grid-template-columns: 1fr;
@@ -1004,10 +963,6 @@ textarea {
   .team-avatar {
     width: 3.75rem;
     height: 3.75rem;
-  }
-
-  .team-member-profile img {
-    transform: none;
   }
 
   .team-avatar {
@@ -1161,7 +1116,4 @@ textarea {
     text-align: center;
   }
 
-  .team-member-profile img {
-    transform: none;
-  }
 }

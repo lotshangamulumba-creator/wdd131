@@ -22,9 +22,6 @@ const siteTranslations = {
     "nav.menu": "Menu",
     "nav.menu.open": "Ouvrir le menu principal",
     "nav.menu.close": "Fermer le menu principal",
-    "language.label": "Choisir la langue",
-    "language.fr": "Afficher le site en français",
-    "language.en": "Afficher le site en anglais",
     "home.eyebrow": "MonPilot School ERP pour les écoles d’Afrique francophone",
     "home.title": "Une gestion scolaire plus claire commence ici.",
     "home.intro": "MonPilot aide les équipes éducatives à suivre les élèves, les résultats et les dossiers de leur établissement.",
@@ -210,235 +207,17 @@ const siteTranslations = {
     "privacy.data.message": "le message que vous rédigez et votre consentement à son utilisation pour répondre à votre demande.",
     "privacy.purpose.title": "Utilisation des informations",
     "privacy.purpose.body": "EduSoft Worldwide utilise ces renseignements pour répondre à votre question, organiser une démonstration ou discuter de l’adéquation de MonPilot School ERP avec les besoins de votre établissement. Les demandes sont transmises à notre service de contact hébergé sur Railway afin que notre équipe puisse vous répondre.",
-    "privacy.local.title": "Préférences enregistrées dans votre navigateur",
-    "privacy.local.body": "Le site enregistre localement votre préférence de langue. Après l’envoi réussi d’une demande, il conserve aussi un compteur local de demandes sur cet appareil. Ces éléments ne sont pas ajoutés au message transmis par le formulaire.",
+    "privacy.local.title": "Données enregistrées dans votre navigateur",
+    "privacy.local.body": "Après l’envoi réussi d’une demande, le site conserve un compteur local de demandes sur cet appareil. Ce compteur n’est pas ajouté au message transmis par le formulaire.",
     "privacy.retention.title": "Durée de conservation",
     "privacy.retention.body": "Les renseignements fournis seront conservés pendant le traitement de votre demande et pendant 12 mois au maximum après le dernier échange, puis supprimés, sauf obligation légale de conservation.",
     "privacy.contact.title": "Nous contacter",
     "privacy.contact.body": "Pour poser une question au sujet de cette notice ou demander la correction d’un renseignement, contactez l’équipe EduSoft Worldwide via le",
     "privacy.contact.link": "formulaire de contact",
     "privacy.review": "Cette notice doit être relue et validée par un professionnel juridique avant sa mise en ligne."
-  },
-  en: {
-    "title.home": "EduSoft Worldwide | Home",
-    "title.product": "MonPilot School ERP | EduSoft Worldwide",
-    "title.about": "About and Contact | EduSoft Worldwide",
-    "title.privacy": "Privacy Policy | EduSoft Worldwide",
-    "title.siteplan": "EduSoft Worldwide | Site Plan",
-    "meta.home": "EduSoft Worldwide creates digital tools for education, beginning with MonPilot School ERP.",
-    "meta.product": "Learn how MonPilot School ERP helps schools organize student information, grades, and academic records.",
-    "meta.about": "Learn about EduSoft Worldwide and get in touch about education technology.",
-    "meta.privacy": "Learn what information EduSoft Worldwide receives through its contact form and how it is used.",
-    "meta.siteplan": "EduSoft Worldwide website plan and its Monpilot School ERP product.",
-    "brand.aria": "EduSoft Worldwide home",
-    "nav.aria": "Main navigation",
-    "nav.home": "Home",
-    "nav.product": "MonPilot School ERP",
-    "nav.about": "About",
-    "nav.contact": "Contact",
-    "nav.menu": "Menu",
-    "nav.menu.open": "Open the main menu",
-    "nav.menu.close": "Close the main menu",
-    "language.label": "Choose language",
-    "language.fr": "Display the website in French",
-    "language.en": "Display the website in English",
-    "home.eyebrow": "MonPilot School ERP for French-speaking African schools",
-    "home.title": "Clearer school management starts here.",
-    "home.intro": "MonPilot helps school teams keep track of students, results, and school records.",
-    "home.demo": "Request a demo",
-    "home.open": "Open the application",
-    "home.account.note": "For schools that already have a MonPilot account.",
-    "home.features.title": "Simpler school tasks, every day",
-    "home.feature.bulletins.title": "Prepare report cards in minutes",
-    "home.feature.bulletins.body": "Find the results you need without re-entering information in multiple places.",
-    "home.feature.averages.title": "Calculate averages and rankings automatically",
-    "home.feature.averages.body": "Results are calculated from the grades entered.",
-    "home.feature.identity.title": "Show your school colors and logo",
-    "home.feature.identity.body": "Adapt the workspace to your school's identity.",
-    "home.feature.backups.title": "Protect school records with backups",
-    "home.feature.backups.body": "Manage licenses suited to your school's needs.",
-    "product.eyebrow": "An EduSoft Worldwide tool for French-speaking African schools",
-    "product.intro": "Organize school information and track your school's results from one place.",
-    "product.open": "Open the application",
-    "product.steps.title": "How it works",
-    "product.step.setup.title": "Set up your school",
-    "product.step.setup.body": "Add classes and prepare your school's tracking spaces.",
-    "product.step.records.title": "Record school information",
-    "product.step.records.body": "Bring together student records and grades for each term.",
-    "product.step.results.title": "Review the results",
-    "product.step.results.body": "Prepare report cards and track calculated averages and rankings.",
-    "product.preview.title": "A look at MonPilot School ERP",
-    "product.preview.dashboard": "Student and class dashboard",
-    "product.preview.report": "School report card and results",
-    "product.preview.identity": "School identity customization",
-    "product.audience.title": "Who is it for?",
-    "product.audience.owner.title": "School owners",
-    "product.audience.owner.body": "Keep an overview of students and school activity.",
-    "product.audience.direction.title": "School leadership",
-    "product.audience.direction.body": "Track results and prepare school report cards.",
-    "product.audience.secretariat.title": "School secretaries",
-    "product.audience.secretariat.body": "Organize student records and administrative information.",
-    "product.audience.teacher.title": "Teachers",
-    "product.audience.teacher.body": "Enter grades and review class results.",
-    "product.cta.title": "Let's talk about your school",
-    "product.cta.body": "Our team can help you see how MonPilot fits into your school's work.",
-    "product.cta.link": "Contact the team",
-    "about.title": "About EduSoft Worldwide",
-    "about.intro": "EduSoft Worldwide is a software initiative focused on education technology. Its first product, MonPilot School ERP, helps schools organize student information, grades, and academic records.",
-    "about.mission.title": "The mission of EduSoft Worldwide",
-    "about.mission.body": "EduSoft Worldwide is a team building practical digital tools that help schools manage their day-to-day academic work.",
-    "about.team.title": "The EduSoft Worldwide team",
-    "about.team.intro": "A team committed to creating useful digital tools for schools across French-speaking Africa.",
-    "about.team.portrait.open": "Enlarge the portrait of Mulumba Justin Célestin Stéphane",
-    "about.team.dialog.close": "Close portrait",
-    "about.team.founder.name": "Mulumba Justin Célestin Stéphane",
-    "about.team.founder.role": "Founder · Front-end developer and designer",
-    "about.team.founder.description": "As EduSoft Worldwide's founder, he contributes to the project through front-end development and design.",
-    "about.team.founder.alt": "Portrait of Mulumba Justin Célestin Stéphane",
-    "about.team.cofounder.name": "Mulumba Tigana",
-    "about.team.cofounder.role": "Co-founder · Full-stack developer",
-    "about.team.cofounder.description": "As co-founder, he contributes to the project in his role as a full-stack developer.",
-    "about.team.raphael.name": "Raphael Mulumba",
-    "about.team.raphael.role": "Full-stack developer",
-    "about.team.raphael.description": "He contributes to the team in his role as a full-stack developer.",
-    "about.team.james.name": "James Mofelendza",
-    "about.team.james.role": "Product Manager",
-    "about.team.james.description": "He supports the team's work in his role as Product Manager.",
-    "about.contact.title": "Contact EduSoft Worldwide",
-    "about.contact.intro": "Have a question about MonPilot or education technology for your school? Tell us what you would like to know using the form below.",
-    "form.required.legend": "Fields marked with an asterisk (*) are required.",
-    "form.name": "Your name",
-    "form.name.placeholder": "Enter your name",
-    "form.email": "Email address",
-    "form.email.placeholder": "name@example.com",
-    "form.school": "School or organization",
-    "form.school.placeholder": "Enter your school name",
-    "form.phone": "Phone or WhatsApp",
-    "form.phone.placeholder": "Your number with country code",
-    "form.optional": "(optional)",
-    "form.role": "Your role",
-    "form.role.choose": "Select your role",
-    "form.role.owner": "School owner",
-    "form.role.principal": "Principal",
-    "form.role.administrator": "Administrator",
-    "form.role.teacher": "Teacher",
-    "form.role.other": "Other",
-    "form.country": "Country",
-    "form.country.placeholder": "For example, Democratic Republic of the Congo",
-    "form.city": "City",
-    "form.city.placeholder": "For example, Kinshasa",
-    "form.studentCount": "Approximate enrollment",
-    "form.studentCount.choose": "Choose a range",
-    "form.consent": "I agree to the use of my information to respond to my inquiry.",
-    "form.privacy.intro": "Read our",
-    "form.privacy.link": "privacy policy",
-    "form.website": "Leave this field empty",
-    "form.message": "How can EduSoft Worldwide help?",
-    "form.message.placeholder": "Describe your inquiry (at least 10 characters)",
-    "form.submit": "Send inquiry",
-    "form.loading": "Sending…",
-    "form.sending": "Sending your inquiry…",
-    "form.success": "Your inquiry has been sent successfully.",
-    "form.error.name.short": "Please enter your name (at least 2 characters).",
-    "form.error.name.long": "Your name must be 100 characters or fewer.",
-    "form.error.school.short": "Please enter your school or organization (at least 2 characters).",
-    "form.error.school.long": "Your school or organization must be 150 characters or fewer.",
-    "form.error.message.short": "Please enter your inquiry (at least 10 characters).",
-    "form.error.message.long": "Your message must be 5000 characters or fewer.",
-    "form.error.email.long": "Your email address must be 254 characters or fewer.",
-    "form.error.email.invalid": "Enter a valid email address.",
-    "form.error.required": "This field is required.",
-    "form.error.phone.long": "Your number must be 40 characters or fewer.",
-    "form.error.country.short": "Enter a country (at least 2 characters).",
-    "form.error.country.long": "Country must be 100 characters or fewer.",
-    "form.error.city.short": "Enter a city (at least 2 characters).",
-    "form.error.city.long": "City must be 100 characters or fewer.",
-    "form.error.studentCount": "Choose your school's enrollment range.",
-    "form.error.consent": "Your consent is required to send this inquiry.",
-    "form.error.validation": "Check the highlighted fields before sending your inquiry.",
-    "form.error.honeypot": "Your inquiry could not be sent. Reload the page and try again.",
-    "form.error.role": "Please select your role.",
-    "form.error.400": "Some information is invalid. Check the highlighted fields and try again.",
-    "form.error.403": "This inquiry was rejected. Check your information or try again later.",
-    "form.error.405": "The contact service cannot accept this request. Please try again later.",
-    "form.error.413": "Your inquiry is too large. Shorten the message to 5000 characters or fewer.",
-    "form.error.415": "The service did not recognize the request format. Try again; if the problem continues, contact EduSoft Worldwide.",
-    "form.error.429": "Too many inquiries have been sent. Please wait before trying again.",
-    "form.error.502": "The contact service is temporarily unavailable. Your answers are saved; please try again later.",
-    "form.error.503": "The contact service is temporarily unavailable. Your answers are saved; please try again later.",
-    "form.error.generic": "The request could not be processed (HTTP {status}). Your answers are saved; please try again later.",
-    "form.error.unconfirmed": "The service did not confirm delivery. Your answers are saved; please try again later.",
-    "form.error.timeout": "The request timed out and sending was not confirmed. Your answers are saved; check before retrying to avoid a duplicate.",
-    "form.error.offline": "Could not reach the contact service. Sending was not confirmed; your answers are saved. Check your connection before trying again.",
-    "form.retry.second": " Try again in {count} second.",
-    "form.retry.seconds": " Try again in {count} seconds.",
-    "form.retry.minute": " Try again in about 1 minute.",
-    "form.retry.minutes": " Try again in about {count} minutes.",
-    "plan.title": "Practical Digital Tools for Education",
-    "plan.intro": "EduSoft Worldwide presents software solutions for education, beginning with Monpilot School ERP, a platform for managing students, grades, and academic records.",
-    "plan.name.title": "Site Name",
-    "plan.name.body": "EduSoft Worldwide combines “education” and “software” to describe my focus on useful digital tools for schools. “Worldwide” reflects my goal of making these tools available to education communities broadly.",
-    "plan.purpose.title": "Site Purpose",
-    "plan.purpose.body": "The website presents EduSoft Worldwide and its education technology products. Its first featured product, Monpilot School ERP, helps schools manage student information, grades, and academic records. Visitors can learn about Monpilot and open its application hosted on Railway. The Monpilot logo in the header opens the application in a new tab.",
-    "plan.purpose.personal": "I chose this topic because I am passionate about software development and educational technology. I am developing Monpilot School ERP and want EduSoft Worldwide to offer digital tools that improve education management in my country.",
-    "plan.audience.title": "Target Audience",
-    "plan.audience.body": "The audience includes school owners, principals, administrators, and teachers looking to organize student data and academic work, as well as people interested in education technology.",
-    "plan.scenarios.title": "Visitor Questions",
-    "plan.scenario.one": "What can a school manage with Monpilot School ERP?",
-    "plan.scenario.two": "Where can I open the Monpilot School ERP application?",
-    "plan.scenario.three": "How can our school contact EduSoft Worldwide?",
-    "plan.colors.title": "Color Scheme",
-    "plan.colors.body": "The palette combines dependable navy, fresh teal, and a warm gold accent. Light backgrounds keep the information easy to scan.",
-    "plan.color.navy": "Deep Navy",
-    "plan.color.navy.use": "Headings, navigation, and footer",
-    "plan.color.teal": "School Teal",
-    "plan.color.teal.use": "Links, buttons, and key accents",
-    "plan.color.gold": "Warm Gold",
-    "plan.color.gold.use": "Highlights and small callouts",
-    "plan.color.paper": "Soft Paper",
-    "plan.color.paper.use": "Page background and content panels",
-    "plan.type.title": "Typography",
-    "plan.type.fraunces": "Fraunces",
-    "plan.type.fraunces.body": "Use Fraunces for the brand name and main page titles. Its expressive serif style gives the brand a distinctive character.",
-    "plan.type.sora": "Sora",
-    "plan.type.sora.body": "Use Sora for body text, section headings, labels, and navigation. Its clear sans-serif letterforms support comfortable reading.",
-    "plan.wireframes.title": "Home Page Wireframes",
-    "plan.wireframes.body": "These diagrams show the planned content order and layout for the EduSoft Worldwide home page.",
-    "plan.wireframe.mobile": "Mobile view",
-    "plan.wireframe.desktop": "Desktop view",
-    "plan.wireframe.header": "Header",
-    "plan.wireframe.content": "Main content",
-    "plan.wireframe.support": "Supporting content",
-    "plan.wireframe.footer": "Footer",
-    "plan.wireframe.nav": "Header and navigation",
-    "plan.footer": "EduSoft Worldwide · Website Plan",
-    "footer.description": "Digital tools designed for schools across French-speaking Africa.",
-    "footer.navigation": "Footer navigation",
-    "footer.product": "MonPilot School ERP",
-    "footer.contact": "Contact",
-    "footer.privacy": "Privacy",
-    "footer.site": "EduSoft Worldwide",
-    "privacy.title": "Privacy Policy",
-    "privacy.intro": "This page explains what information is collected when you contact EduSoft Worldwide and how it is used.",
-    "privacy.data.title": "Information collected",
-    "privacy.data.intro": "When you submit an inquiry, the form sends the information you choose to provide:",
-    "privacy.data.identity": "your name, email address, and, if you choose, your phone or WhatsApp number;",
-    "privacy.data.school": "your school’s name, your role, its country and city, and its enrollment range;",
-    "privacy.data.message": "the message you write and your consent to its use for responding to your inquiry.",
-    "privacy.purpose.title": "How information is used",
-    "privacy.purpose.body": "EduSoft Worldwide uses this information to answer your question, arrange a demonstration, or discuss whether MonPilot School ERP meets your school’s needs. Inquiries are sent through our contact service hosted on Railway so our team can respond.",
-    "privacy.local.title": "Preferences stored in your browser",
-    "privacy.local.body": "The site stores your language preference locally. After an inquiry is successfully sent, it also keeps a local inquiry counter on that device. These items are not added to the message sent through the form.",
-    "privacy.retention.title": "How long information is kept",
-    "privacy.retention.body": "The information you provide will be kept while your inquiry is being handled and for up to 12 months after the last exchange, then deleted unless retention is required by law.",
-    "privacy.contact.title": "Contact us",
-    "privacy.contact.body": "To ask a question about this notice or request a correction to information, contact the EduSoft Worldwide team through the",
-    "privacy.contact.link": "contact form",
-    "privacy.review": "This notice must be reviewed and approved by a legal professional before it is published."
   }
 };
 
-let currentLanguage = "fr";
 const menuToggle = document.querySelector(".menu-toggle");
 const primaryNavigation = document.querySelector("#site-navigation");
 
@@ -457,7 +236,7 @@ function updateMenuLabel() {
 }
 
 function translate(key, replacements = {}) {
-  let message = siteTranslations[currentLanguage][key] || siteTranslations.fr[key] || key;
+  let message = siteTranslations.fr[key] || key;
 
   Object.entries(replacements).forEach(([name, value]) => {
     message = message.replace(`{${name}}`, value);
@@ -491,9 +270,8 @@ function showFeedback(feedback, key, role = "status", details = {}) {
   updateFeedback(feedback);
 }
 
-function applyLanguage(language, persist = true) {
-  currentLanguage = language === "en" ? "en" : "fr";
-  document.documentElement.lang = currentLanguage;
+function applyTranslations() {
+  document.documentElement.lang = "fr";
 
   const page = document.body.dataset.page;
   document.title = translate(`title.${page}`);
@@ -513,15 +291,6 @@ function applyLanguage(language, persist = true) {
   document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
     element.setAttribute("alt", translate(element.dataset.i18nAlt));
   });
-  document.querySelectorAll(".language-switch").forEach((element) => {
-    element.hidden = false;
-  });
-  document.querySelectorAll("[data-language]").forEach((button) => {
-    button.setAttribute(
-      "aria-pressed",
-      `${button.dataset.language === currentLanguage}`
-    );
-  });
   updateMenuLabel();
 
   const feedback = document.querySelector("#form-feedback");
@@ -537,23 +306,6 @@ function applyLanguage(language, persist = true) {
     submitButton.textContent = translate("form.loading");
   }
 
-  if (persist) {
-    try {
-      localStorage.setItem("edusoftLanguage", currentLanguage);
-    } catch (error) {
-      // Keep the selected language for this page view when storage is unavailable.
-    }
-  }
-
-}
-
-try {
-  const savedLanguage = localStorage.getItem("edusoftLanguage");
-  if (savedLanguage === "en" || savedLanguage === "fr") {
-    currentLanguage = savedLanguage;
-  }
-} catch (error) {
-  currentLanguage = "fr";
 }
 
 function getRetryAfterMessage(retryAfter) {
@@ -583,11 +335,7 @@ function getRetryAfterMessage(retryAfter) {
   return "";
 }
 
-document.querySelectorAll("[data-language]").forEach((button) => {
-  button.addEventListener("click", () => applyLanguage(button.dataset.language));
-});
-
-applyLanguage(currentLanguage, false);
+applyTranslations();
 
 const currentYear = document.querySelector("[data-current-year]");
 if (currentYear) {
