@@ -119,41 +119,94 @@
 <section class="contact" id="contact" aria-labelledby="contact-title">
   <h2 id="contact-title" data-i18n="about.contact.title">Contacter EduSoft Worldwide</h2>
   <p data-i18n="about.contact.intro">Vous avez une question sur Monpilot ou les technologies éducatives pour votre établissement ? Décrivez votre demande dans le formulaire ci-dessous.</p>
-       <form id="contact-form" method="post">
-  <div class="form-group">
-    <label for="full-name" data-i18n="form.name">Votre nom</label>
-    <input type="text" id="full-name" name="name" minlength="2" maxlength="100" required autocomplete="name" data-i18n-placeholder="form.name.placeholder" placeholder="Saisissez votre nom">
-  </div>
+  <form id="contact-form" method="post" novalidate>
+    <fieldset class="contact-fields">
+      <legend data-i18n="form.required.legend">Les champs marqués d’un astérisque (*) sont obligatoires.</legend>
 
-  <div class="form-group">
-    <label for="email" data-i18n="form.email">Adresse e-mail</label>
-    <input type="email" id="email" name="email" maxlength="254" required autocomplete="email" data-i18n-placeholder="form.email.placeholder" placeholder="nom@exemple.com">
-  </div>
+      <div class="form-group">
+        <label for="full-name"><span data-i18n="form.name">Votre nom</span> <span class="required-mark" aria-hidden="true">*</span></label>
+        <input type="text" id="full-name" name="name" minlength="2" maxlength="100" required aria-required="true" aria-describedby="name-error" data-contact-field data-error-id="name-error" autocomplete="name" data-i18n-placeholder="form.name.placeholder" placeholder="Saisissez votre nom">
+        <p class="field-error" id="name-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
 
-  <div class="form-group">
-    <label for="school" data-i18n="form.school">Établissement ou organisation</label>
-    <input type="text" id="school" name="school" minlength="2" maxlength="150" required autocomplete="organization" data-i18n-placeholder="form.school.placeholder" placeholder="Nom de votre établissement">
-  </div>
+      <div class="form-group">
+        <label for="email"><span data-i18n="form.email">Adresse e-mail</span> <span class="required-mark" aria-hidden="true">*</span></label>
+        <input type="email" id="email" name="email" maxlength="254" required aria-required="true" aria-describedby="email-error" data-contact-field data-error-id="email-error" autocomplete="email" data-i18n-placeholder="form.email.placeholder" placeholder="nom@exemple.com">
+        <p class="field-error" id="email-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
 
-  <div class="form-group">
-    <label for="role" data-i18n="form.role">Votre fonction</label>
-    <select id="role" name="role" required>
-      <option value="" disabled selected data-i18n="form.role.choose">Choisissez votre fonction</option>
-      <option value="school-owner" data-i18n="form.role.owner">Propriétaire d’établissement</option>
-      <option value="principal" data-i18n="form.role.principal">Directeur ou directrice</option>
-      <option value="administrator" data-i18n="form.role.administrator">Administrateur ou administratrice</option>
-      <option value="teacher" data-i18n="form.role.teacher">Enseignant ou enseignante</option>
-      <option value="other" data-i18n="form.role.other">Autre</option>
-    </select>
-  </div>
+      <div class="form-group">
+        <label for="school"><span data-i18n="form.school">Établissement ou organisation</span> <span class="required-mark" aria-hidden="true">*</span></label>
+        <input type="text" id="school" name="school" minlength="2" maxlength="150" required aria-required="true" aria-describedby="school-error" data-contact-field data-error-id="school-error" autocomplete="organization" data-i18n-placeholder="form.school.placeholder" placeholder="Nom de votre établissement">
+        <p class="field-error" id="school-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
 
-  <div class="form-group">
-    <label for="message" data-i18n="form.message">Comment EduSoft Worldwide peut-il vous aider ?</label>
-    <textarea id="message" name="message" rows="5" minlength="10" maxlength="5000" required data-i18n-placeholder="form.message.placeholder" placeholder="Décrivez votre demande (10 caractères minimum)"></textarea>
-  </div>
+      <div class="form-group">
+        <label for="phone"><span data-i18n="form.phone">Téléphone ou WhatsApp</span> <span class="optional-note" data-i18n="form.optional">(facultatif)</span></label>
+        <input type="tel" id="phone" name="phone" maxlength="40" aria-describedby="phone-error" data-contact-field data-error-id="phone-error" autocomplete="tel" data-i18n-placeholder="form.phone.placeholder" placeholder="+243 …">
+        <p class="field-error" id="phone-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
 
-  <button type="submit" data-i18n="form.submit">Envoyer la demande</button>
-</form>
+      <div class="form-group">
+        <label for="role"><span data-i18n="form.role">Votre fonction</span> <span class="required-mark" aria-hidden="true">*</span></label>
+        <select id="role" name="role" required aria-required="true" aria-describedby="role-error" data-contact-field data-error-id="role-error">
+          <option value="" disabled selected data-i18n="form.role.choose">Choisissez votre fonction</option>
+          <option value="school-owner" data-i18n="form.role.owner">Propriétaire d’établissement</option>
+          <option value="principal" data-i18n="form.role.principal">Directeur ou directrice</option>
+          <option value="administrator" data-i18n="form.role.administrator">Administrateur ou administratrice</option>
+          <option value="teacher" data-i18n="form.role.teacher">Enseignant ou enseignante</option>
+          <option value="other" data-i18n="form.role.other">Autre</option>
+        </select>
+        <p class="field-error" id="role-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="country"><span data-i18n="form.country">Pays</span> <span class="required-mark" aria-hidden="true">*</span></label>
+        <input type="text" id="country" name="country" minlength="2" maxlength="100" required aria-required="true" aria-describedby="country-error" data-contact-field data-error-id="country-error" autocomplete="country-name" data-i18n-placeholder="form.country.placeholder" placeholder="Ex. République démocratique du Congo">
+        <p class="field-error" id="country-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="city"><span data-i18n="form.city">Ville</span> <span class="required-mark" aria-hidden="true">*</span></label>
+        <input type="text" id="city" name="city" minlength="2" maxlength="100" required aria-required="true" aria-describedby="city-error" data-contact-field data-error-id="city-error" autocomplete="address-level2" data-i18n-placeholder="form.city.placeholder" placeholder="Ex. Kinshasa">
+        <p class="field-error" id="city-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="student-count"><span data-i18n="form.studentCount">Effectif approximatif</span> <span class="required-mark" aria-hidden="true">*</span></label>
+        <select id="student-count" name="studentCountBand" required aria-required="true" aria-describedby="student-count-error" data-contact-field data-error-id="student-count-error">
+          <option value="" disabled selected data-i18n="form.studentCount.choose">Choisissez une tranche</option>
+          <option value="&lt;200">&lt;200</option>
+          <option value="200-500">200–500</option>
+          <option value="500-1000">500–1000</option>
+          <option value="&gt;1000">&gt;1000</option>
+        </select>
+        <p class="field-error" id="student-count-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="message"><span data-i18n="form.message">Comment EduSoft Worldwide peut-il vous aider ?</span> <span class="required-mark" aria-hidden="true">*</span></label>
+        <textarea id="message" name="message" rows="5" minlength="10" maxlength="5000" required aria-required="true" aria-describedby="message-error" data-contact-field data-error-id="message-error" data-i18n-placeholder="form.message.placeholder" placeholder="Décrivez votre demande (10 caractères minimum)"></textarea>
+        <p class="field-error" id="message-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
+
+      <div class="form-group consent-field">
+        <div class="consent-row">
+          <input type="checkbox" id="consent" name="consent" value="true" required aria-required="true" aria-describedby="consent-error consent-details" data-contact-field data-error-id="consent-error">
+          <label for="consent"><span data-i18n="form.consent">J’accepte l’utilisation de mes informations pour répondre à ma demande.</span> <span class="required-mark" aria-hidden="true">*</span></label>
+        </div>
+        <p class="consent-details" id="consent-details"><span data-i18n="form.privacy.intro">Consultez notre</span> <a href="privacy.html" data-i18n="form.privacy.link">politique de confidentialité</a>.</p>
+        <p class="field-error" id="consent-error" aria-live="polite" aria-atomic="true"></p>
+      </div>
+    </fieldset>
+
+    <div class="form-trap" aria-hidden="true">
+      <label for="website" data-i18n="form.website">Ne remplissez pas ce champ</label>
+      <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+
+    <button type="submit" data-i18n="form.submit">Envoyer la demande</button>
+  </form>
 
 <p id="form-feedback" aria-live="polite" role="status"></p>
 </section>

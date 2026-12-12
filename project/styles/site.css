@@ -575,9 +575,41 @@ button:disabled {
   gap: 1rem;
 }
 
+.contact-fields {
+  display: grid;
+  min-width: 0;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.contact-fields legend {
+  margin-bottom: 0.25rem;
+  color: var(--navy);
+  font-weight: 700;
+}
+
 .form-group {
   display: grid;
   gap: 0.35rem;
+}
+
+.required-mark {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.optional-note {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.field-error {
+  margin: 0;
+  color: var(--navy);
+  font-size: 0.875rem;
+  font-weight: 600;
 }
 
 input,
@@ -588,6 +620,57 @@ textarea {
   border: 1px solid #9aabb6;
   border-radius: 6px;
   font: inherit;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: var(--navy);
+}
+
+input[type="checkbox"] {
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  accent-color: var(--teal);
+}
+
+.consent-row {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.65rem;
+}
+
+.consent-row label {
+  display: flex;
+  min-height: 44px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.consent-row label > span:first-child {
+  min-width: 0;
+}
+
+.consent-details {
+  margin: 0 0 0 2.4rem;
+}
+
+.consent-details a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+
+.form-trap {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 textarea {

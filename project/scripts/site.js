@@ -88,12 +88,16 @@ const siteTranslations = {
     "about.team.james.description": "Il accompagne le travail de l’équipe dans son rôle de chef de produit.",
     "about.contact.title": "Contacter EduSoft Worldwide",
     "about.contact.intro": "Vous avez une question sur MonPilot ou les technologies éducatives pour votre établissement ? Décrivez votre demande dans le formulaire ci-dessous.",
+    "form.required.legend": "Les champs marqués d’un astérisque (*) sont obligatoires.",
     "form.name": "Votre nom",
     "form.name.placeholder": "Saisissez votre nom",
     "form.email": "Adresse e-mail",
     "form.email.placeholder": "nom@exemple.com",
     "form.school": "Établissement ou organisation",
     "form.school.placeholder": "Nom de votre établissement",
+    "form.phone": "Téléphone ou WhatsApp",
+    "form.phone.placeholder": "Votre numéro avec indicatif",
+    "form.optional": "(facultatif)",
     "form.role": "Votre fonction",
     "form.role.choose": "Choisissez votre fonction",
     "form.role.owner": "Propriétaire d’établissement",
@@ -101,6 +105,16 @@ const siteTranslations = {
     "form.role.administrator": "Administrateur ou administratrice",
     "form.role.teacher": "Enseignant ou enseignante",
     "form.role.other": "Autre",
+    "form.country": "Pays",
+    "form.country.placeholder": "Ex. République démocratique du Congo",
+    "form.city": "Ville",
+    "form.city.placeholder": "Ex. Kinshasa",
+    "form.studentCount": "Effectif approximatif",
+    "form.studentCount.choose": "Choisissez une tranche",
+    "form.consent": "J’accepte l’utilisation de mes informations pour répondre à ma demande.",
+    "form.privacy.intro": "Consultez notre",
+    "form.privacy.link": "politique de confidentialité",
+    "form.website": "Ne remplissez pas ce champ",
     "form.message": "Comment EduSoft Worldwide peut-il vous aider ?",
     "form.message.placeholder": "Décrivez votre demande (10 caractères minimum)",
     "form.submit": "Envoyer la demande",
@@ -114,6 +128,17 @@ const siteTranslations = {
     "form.error.message.short": "Veuillez saisir votre demande (10 caractères minimum).",
     "form.error.message.long": "Votre message ne doit pas dépasser 5000 caractères.",
     "form.error.email.long": "L’adresse e-mail ne doit pas dépasser 254 caractères.",
+    "form.error.email.invalid": "Saisissez une adresse e-mail valide.",
+    "form.error.required": "Ce champ est obligatoire.",
+    "form.error.phone.long": "Le numéro ne doit pas dépasser 40 caractères.",
+    "form.error.country.short": "Saisissez un pays (au moins 2 caractères).",
+    "form.error.country.long": "Le pays ne doit pas dépasser 100 caractères.",
+    "form.error.city.short": "Saisissez une ville (au moins 2 caractères).",
+    "form.error.city.long": "La ville ne doit pas dépasser 100 caractères.",
+    "form.error.studentCount": "Choisissez la tranche d’effectif de votre établissement.",
+    "form.error.consent": "Votre accord est nécessaire pour envoyer cette demande.",
+    "form.error.validation": "Vérifiez les champs signalés avant d’envoyer votre demande.",
+    "form.error.honeypot": "La demande n’a pas pu être envoyée. Rechargez la page puis réessayez.",
     "form.error.role": "Veuillez choisir votre fonction.",
     "form.error.400": "Certaines informations sont invalides. Vérifiez les champs signalés puis réessayez.",
     "form.error.403": "L’envoi de cette demande est refusé. Vérifiez vos informations ou réessayez plus tard.",
@@ -262,12 +287,16 @@ const siteTranslations = {
     "about.team.james.description": "He supports the team's work in his role as Product Manager.",
     "about.contact.title": "Contact EduSoft Worldwide",
     "about.contact.intro": "Have a question about MonPilot or education technology for your school? Tell us what you would like to know using the form below.",
+    "form.required.legend": "Fields marked with an asterisk (*) are required.",
     "form.name": "Your name",
     "form.name.placeholder": "Enter your name",
     "form.email": "Email address",
     "form.email.placeholder": "name@example.com",
     "form.school": "School or organization",
     "form.school.placeholder": "Enter your school name",
+    "form.phone": "Phone or WhatsApp",
+    "form.phone.placeholder": "Your number with country code",
+    "form.optional": "(optional)",
     "form.role": "Your role",
     "form.role.choose": "Select your role",
     "form.role.owner": "School owner",
@@ -275,6 +304,16 @@ const siteTranslations = {
     "form.role.administrator": "Administrator",
     "form.role.teacher": "Teacher",
     "form.role.other": "Other",
+    "form.country": "Country",
+    "form.country.placeholder": "For example, Democratic Republic of the Congo",
+    "form.city": "City",
+    "form.city.placeholder": "For example, Kinshasa",
+    "form.studentCount": "Approximate enrollment",
+    "form.studentCount.choose": "Choose a range",
+    "form.consent": "I agree to the use of my information to respond to my inquiry.",
+    "form.privacy.intro": "Read our",
+    "form.privacy.link": "privacy policy",
+    "form.website": "Leave this field empty",
     "form.message": "How can EduSoft Worldwide help?",
     "form.message.placeholder": "Describe your inquiry (at least 10 characters)",
     "form.submit": "Send inquiry",
@@ -288,6 +327,17 @@ const siteTranslations = {
     "form.error.message.short": "Please enter your inquiry (at least 10 characters).",
     "form.error.message.long": "Your message must be 5000 characters or fewer.",
     "form.error.email.long": "Your email address must be 254 characters or fewer.",
+    "form.error.email.invalid": "Enter a valid email address.",
+    "form.error.required": "This field is required.",
+    "form.error.phone.long": "Your number must be 40 characters or fewer.",
+    "form.error.country.short": "Enter a country (at least 2 characters).",
+    "form.error.country.long": "Country must be 100 characters or fewer.",
+    "form.error.city.short": "Enter a city (at least 2 characters).",
+    "form.error.city.long": "City must be 100 characters or fewer.",
+    "form.error.studentCount": "Choose your school's enrollment range.",
+    "form.error.consent": "Your consent is required to send this inquiry.",
+    "form.error.validation": "Check the highlighted fields before sending your inquiry.",
+    "form.error.honeypot": "Your inquiry could not be sent. Reload the page and try again.",
     "form.error.role": "Please select your role.",
     "form.error.400": "Some information is invalid. Check the highlighted fields and try again.",
     "form.error.403": "This inquiry was rejected. Check your information or try again later.",
@@ -442,6 +492,9 @@ function applyLanguage(language, persist = true) {
   if (feedback) {
     updateFeedback(feedback);
   }
+  document.querySelectorAll(".field-error[data-error-key]").forEach((error) => {
+    error.textContent = translate(error.dataset.errorKey);
+  });
 
   const submitButton = document.querySelector('#contact-form button[type="submit"]');
   if (submitButton && submitButton.disabled) {
@@ -538,50 +591,132 @@ if (menuToggle && primaryNavigation) {
   }
 }
 
+function getContactFieldError(field) {
+  const value = field.type === "checkbox" ? field.checked : field.value.trim();
+
+  if (field.required && !value) {
+    if (field.name === "consent") {
+      return "form.error.consent";
+    }
+
+    if (field.name === "studentCountBand") {
+      return "form.error.studentCount";
+    }
+
+    if (field.name === "role") {
+      return "form.error.role";
+    }
+
+    return "form.error.required";
+  }
+
+  if (field.name === "email") {
+    if (value.length > 254) {
+      return "form.error.email.long";
+    }
+    if (field.validity.typeMismatch) {
+      return "form.error.email.invalid";
+    }
+  }
+
+  if (field.name === "phone" && value.length > 40) {
+    return "form.error.phone.long";
+  }
+
+  if (field.name === "name" && value.length < 2) {
+    return "form.error.name.short";
+  }
+  if (field.name === "name" && value.length > 100) {
+    return "form.error.name.long";
+  }
+
+  if (field.name === "school" && value.length < 2) {
+    return "form.error.school.short";
+  }
+  if (field.name === "school" && value.length > 150) {
+    return "form.error.school.long";
+  }
+
+  if (field.name === "country" && value.length < 2) {
+    return "form.error.country.short";
+  }
+  if (field.name === "country" && value.length > 100) {
+    return "form.error.country.long";
+  }
+
+  if (field.name === "city" && value.length < 2) {
+    return "form.error.city.short";
+  }
+  if (field.name === "city" && value.length > 100) {
+    return "form.error.city.long";
+  }
+
+  if (field.name === "studentCountBand" &&
+      !["<200", "200-500", "500-1000", ">1000"].includes(value)) {
+    return "form.error.studentCount";
+  }
+
+  if (field.name === "message" && value.length < 10) {
+    return "form.error.message.short";
+  }
+  if (field.name === "message" && value.length > 5000) {
+    return "form.error.message.long";
+  }
+
+  return "";
+}
+
+function updateContactFieldError(field) {
+  const errorKey = getContactFieldError(field);
+  const errorElement = document.getElementById(field.dataset.errorId);
+  errorElement.textContent = errorKey ? translate(errorKey) : "";
+
+  if (errorKey) {
+    errorElement.dataset.errorKey = errorKey;
+  } else {
+    delete errorElement.dataset.errorKey;
+  }
+
+  field.setCustomValidity(errorKey ? translate(errorKey) : "");
+  field.setAttribute("aria-invalid", `${Boolean(errorKey)}`);
+  return !errorKey;
+}
+
+function clearContactFieldErrors(form) {
+  form.querySelectorAll("[data-contact-field]").forEach((field) => {
+    field.setCustomValidity("");
+    field.setAttribute("aria-invalid", "false");
+    const errorElement = document.getElementById(field.dataset.errorId);
+    errorElement.textContent = "";
+    delete errorElement.dataset.errorKey;
+  });
+}
+
 async function handleContactSubmit(event) {
   event.preventDefault();
 
   const form = event.currentTarget;
   const feedback = document.querySelector("#form-feedback");
   const submitButton = form.querySelector('button[type="submit"]');
-  const name = form.elements.name.value.trim();
+  const contactFields = [...form.querySelectorAll("[data-contact-field]")];
 
   if (form.dataset.submitting === "true") {
     return;
   }
 
-  [
-    [form.elements.name, "name", 2, 100],
-    [form.elements.school, "school", 2, 150],
-    [form.elements.message, "message", 10, 5000]
-  ].forEach(([field, label, minLength, maxLength]) => {
-    const value = field.value.trim();
-    let message = "";
+  if (form.elements.website.value.trim()) {
+    showFeedback(feedback, "form.error.honeypot", "alert");
+    return;
+  }
 
-    if (value.length < minLength) {
-      message = translate(`form.error.${label}.short`);
-    } else if (value.length > maxLength) {
-      message = translate(`form.error.${label}.long`);
-    }
-
-    field.setCustomValidity(message);
-  });
-
-  form.elements.role.setCustomValidity(
-    form.elements.role.value
-      ? ""
-      : translate("form.error.role")
+  form.dataset.validationAttempted = "true";
+  const invalidFields = contactFields.filter((field) =>
+    !updateContactFieldError(field)
   );
 
-  const email = form.elements.email.value.trim();
-  form.elements.email.setCustomValidity(
-    email.length > 254
-      ? translate("form.error.email.long")
-      : ""
-  );
-
-  if (!form.checkValidity()) {
-    form.reportValidity();
+  if (invalidFields.length > 0) {
+    showFeedback(feedback, "form.error.validation", "alert");
+    invalidFields[0].focus();
     return;
   }
 
@@ -595,19 +730,30 @@ async function handleContactSubmit(event) {
   const timeoutId = window.setTimeout(() => controller.abort(), 15000);
 
   try {
+    const phone = form.elements.phone.value.trim();
+    const payload = {
+      name: form.elements.name.value.trim(),
+      email: form.elements.email.value.trim(),
+      school: form.elements.school.value.trim(),
+      role: form.elements.role.value,
+      message: form.elements.message.value.trim(),
+      country: form.elements.country.value.trim(),
+      city: form.elements.city.value.trim(),
+      studentCountBand: form.elements.studentCountBand.value,
+      consent: true
+    };
+
+    if (phone) {
+      payload.phone = phone;
+    }
+
     const response = await fetch(CONTACT_API_URL, {
       method: "POST",
       headers: {
         "Accept": "application/json",
         "Content-Type": "application/json"
       },
-      body: JSON.stringify({
-        name,
-        email,
-        school: form.elements.school.value.trim(),
-        role: form.elements.role.value,
-        message: form.elements.message.value.trim()
-      }),
+      body: JSON.stringify(payload),
       signal: controller.signal
     });
 
@@ -659,6 +805,8 @@ async function handleContactSubmit(event) {
 
     showFeedback(feedback, "form.success");
     form.reset();
+    clearContactFieldErrors(form);
+    delete form.dataset.validationAttempted;
 
     try {
       const previousCount =
@@ -687,11 +835,33 @@ const contactForm = document.querySelector("#contact-form");
 
 if (contactForm) {
   contactForm.addEventListener("submit", handleContactSubmit);
-  contactForm.addEventListener("input", (event) => {
-    if (typeof event.target.setCustomValidity === "function") {
-      event.target.setCustomValidity("");
+  const contactFields = [...contactForm.querySelectorAll("[data-contact-field]")];
+
+  const updateContactErrors = (event) => {
+    const field = event.target;
+    if (!field.matches("[data-contact-field]")) {
+      return;
     }
-  });
+
+    field.setCustomValidity("");
+    if (contactForm.dataset.validationAttempted !== "true") {
+      return;
+    }
+
+    updateContactFieldError(field);
+    const hasErrors = contactFields.some((contactField) =>
+      Boolean(getContactFieldError(contactField))
+    );
+    const feedback = document.querySelector("#form-feedback");
+    if (!hasErrors && feedback.dataset.messageKey === "form.error.validation") {
+      feedback.textContent = "";
+      delete feedback.dataset.messageKey;
+      feedback.setAttribute("role", "status");
+    }
+  };
+
+  contactForm.addEventListener("input", updateContactErrors);
+  contactForm.addEventListener("change", updateContactErrors);
 }
 
 function initializeBrandShimmer() {
