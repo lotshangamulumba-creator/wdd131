@@ -7,11 +7,13 @@ const siteTranslations = {
     "title.product": "MonPilot School ERP | EduSoft Worldwide",
     "title.about": "À propos et contact | EduSoft Worldwide",
     "title.references": "Références | EduSoft Worldwide",
+    "title.privacy": "Politique de confidentialité | EduSoft Worldwide",
     "title.siteplan": "EduSoft Worldwide | Plan du site",
     "meta.home": "EduSoft Worldwide crée des outils numériques pour l’éducation, à commencer par MonPilot School ERP.",
     "meta.product": "Découvrez comment MonPilot School ERP aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
     "meta.about": "Découvrez EduSoft Worldwide et contactez-nous au sujet des technologies éducatives.",
     "meta.references": "Références des contenus et médias utilisés sur le site EduSoft Worldwide.",
+    "meta.privacy": "Découvrez quelles informations EduSoft Worldwide reçoit par le formulaire de contact et comment elles sont utilisées.",
     "meta.siteplan": "Plan du site EduSoft Worldwide et de son produit Monpilot School ERP.",
     "brand.aria": "Accueil EduSoft Worldwide",
     "nav.aria": "Navigation principale",
@@ -198,19 +200,43 @@ const siteTranslations = {
     "plan.wireframe.footer": "Pied de page",
     "plan.wireframe.nav": "En-tête et navigation",
     "plan.footer": "EduSoft Worldwide · Plan du site",
+    "footer.description": "Des outils numériques conçus pour les écoles d’Afrique francophone.",
+    "footer.navigation": "Navigation de pied de page",
+    "footer.product": "MonPilot School ERP",
+    "footer.contact": "Contact",
     "footer.references": "Références",
-    "footer.site": "EduSoft Worldwide"
+    "footer.privacy": "Confidentialité",
+    "footer.site": "EduSoft Worldwide",
+    "privacy.title": "Politique de confidentialité",
+    "privacy.intro": "Cette page explique quelles informations sont recueillies lorsque vous contactez EduSoft Worldwide et à quelles fins elles sont utilisées.",
+    "privacy.data.title": "Informations recueillies",
+    "privacy.data.intro": "Lorsque vous envoyez une demande, le formulaire transmet les renseignements que vous choisissez de fournir :",
+    "privacy.data.identity": "votre nom, votre adresse e-mail et, si vous le souhaitez, votre numéro de téléphone ou WhatsApp ;",
+    "privacy.data.school": "le nom de votre établissement, votre fonction, son pays, sa ville et sa tranche d’effectif ;",
+    "privacy.data.message": "le message que vous rédigez et votre consentement à son utilisation pour répondre à votre demande.",
+    "privacy.purpose.title": "Utilisation des informations",
+    "privacy.purpose.body": "EduSoft Worldwide utilise ces renseignements pour répondre à votre question, organiser une démonstration ou discuter de l’adéquation de MonPilot School ERP avec les besoins de votre établissement. Les demandes sont transmises à notre service de contact hébergé sur Railway afin que notre équipe puisse vous répondre.",
+    "privacy.local.title": "Préférences enregistrées dans votre navigateur",
+    "privacy.local.body": "Le site enregistre localement votre préférence de langue. Après l’envoi réussi d’une demande, il conserve aussi un compteur local de demandes sur cet appareil. Ces éléments ne sont pas ajoutés au message transmis par le formulaire.",
+    "privacy.retention.title": "Durée de conservation",
+    "privacy.retention.body": "Les renseignements fournis seront conservés pendant le traitement de votre demande et pendant 12 mois au maximum après le dernier échange, puis supprimés, sauf obligation légale de conservation.",
+    "privacy.contact.title": "Nous contacter",
+    "privacy.contact.body": "Pour poser une question au sujet de cette notice ou demander la correction d’un renseignement, contactez l’équipe EduSoft Worldwide via le",
+    "privacy.contact.link": "formulaire de contact",
+    "privacy.review": "Cette notice doit être relue et validée par un professionnel juridique avant sa mise en ligne."
   },
   en: {
     "title.home": "EduSoft Worldwide | Home",
     "title.product": "MonPilot School ERP | EduSoft Worldwide",
     "title.about": "About and Contact | EduSoft Worldwide",
     "title.references": "References | EduSoft Worldwide",
+    "title.privacy": "Privacy Policy | EduSoft Worldwide",
     "title.siteplan": "EduSoft Worldwide | Site Plan",
     "meta.home": "EduSoft Worldwide creates digital tools for education, beginning with MonPilot School ERP.",
     "meta.product": "Learn how MonPilot School ERP helps schools organize student information, grades, and academic records.",
     "meta.about": "Learn about EduSoft Worldwide and get in touch about education technology.",
     "meta.references": "References for content and media used on the EduSoft Worldwide website.",
+    "meta.privacy": "Learn what information EduSoft Worldwide receives through its contact form and how it is used.",
     "meta.siteplan": "EduSoft Worldwide website plan and its Monpilot School ERP product.",
     "brand.aria": "EduSoft Worldwide home",
     "nav.aria": "Main navigation",
@@ -397,8 +423,30 @@ const siteTranslations = {
     "plan.wireframe.footer": "Footer",
     "plan.wireframe.nav": "Header and navigation",
     "plan.footer": "EduSoft Worldwide · Website Plan",
+    "footer.description": "Digital tools designed for schools across French-speaking Africa.",
+    "footer.navigation": "Footer navigation",
+    "footer.product": "MonPilot School ERP",
+    "footer.contact": "Contact",
     "footer.references": "References",
-    "footer.site": "EduSoft Worldwide"
+    "footer.privacy": "Privacy",
+    "footer.site": "EduSoft Worldwide",
+    "privacy.title": "Privacy Policy",
+    "privacy.intro": "This page explains what information is collected when you contact EduSoft Worldwide and how it is used.",
+    "privacy.data.title": "Information collected",
+    "privacy.data.intro": "When you submit an inquiry, the form sends the information you choose to provide:",
+    "privacy.data.identity": "your name, email address, and, if you choose, your phone or WhatsApp number;",
+    "privacy.data.school": "your school’s name, your role, its country and city, and its enrollment range;",
+    "privacy.data.message": "the message you write and your consent to its use for responding to your inquiry.",
+    "privacy.purpose.title": "How information is used",
+    "privacy.purpose.body": "EduSoft Worldwide uses this information to answer your question, arrange a demonstration, or discuss whether MonPilot School ERP meets your school’s needs. Inquiries are sent through our contact service hosted on Railway so our team can respond.",
+    "privacy.local.title": "Preferences stored in your browser",
+    "privacy.local.body": "The site stores your language preference locally. After an inquiry is successfully sent, it also keeps a local inquiry counter on that device. These items are not added to the message sent through the form.",
+    "privacy.retention.title": "How long information is kept",
+    "privacy.retention.body": "The information you provide will be kept while your inquiry is being handled and for up to 12 months after the last exchange, then deleted unless retention is required by law.",
+    "privacy.contact.title": "Contact us",
+    "privacy.contact.body": "To ask a question about this notice or request a correction to information, contact the EduSoft Worldwide team through the",
+    "privacy.contact.link": "contact form",
+    "privacy.review": "This notice must be reviewed and approved by a legal professional before it is published."
   }
 };
 
@@ -552,6 +600,13 @@ document.querySelectorAll("[data-language]").forEach((button) => {
 });
 
 applyLanguage(currentLanguage, false);
+
+const currentYear = document.querySelector("[data-current-year]");
+if (currentYear) {
+  const year = String(new Date().getFullYear());
+  currentYear.textContent = year;
+  currentYear.dateTime = year;
+}
 
 if (menuToggle && primaryNavigation) {
   const setMenuOpen = (isOpen) => {
