@@ -72,6 +72,8 @@ const siteTranslations = {
     "about.mission.body": "EduSoft Worldwide est une équipe qui conçoit des outils numériques pratiques pour aider les établissements à mieux gérer leur activité scolaire.",
     "about.team.title": "L’équipe EduSoft Worldwide",
     "about.team.intro": "Une équipe engagée pour des outils numériques utiles aux écoles d’Afrique francophone.",
+    "about.team.portrait.open": "Agrandir le portrait de Mulumba Justin Célestin Stéphane",
+    "about.team.dialog.close": "Fermer le portrait",
     "about.team.founder.name": "Mulumba Justin Célestin Stéphane",
     "about.team.founder.role": "Fondateur · Développeur front-end et designer",
     "about.team.founder.description": "À la fondation d’EduSoft Worldwide, il contribue au projet par le développement front-end et le design.",
@@ -287,6 +289,8 @@ const siteTranslations = {
     "about.mission.body": "EduSoft Worldwide is a team building practical digital tools that help schools manage their day-to-day academic work.",
     "about.team.title": "The EduSoft Worldwide team",
     "about.team.intro": "A team committed to creating useful digital tools for schools across French-speaking Africa.",
+    "about.team.portrait.open": "Enlarge the portrait of Mulumba Justin Célestin Stéphane",
+    "about.team.dialog.close": "Close portrait",
     "about.team.founder.name": "Mulumba Justin Célestin Stéphane",
     "about.team.founder.role": "Founder · Front-end developer and designer",
     "about.team.founder.description": "As EduSoft Worldwide's founder, he contributes to the project through front-end development and design.",
@@ -932,57 +936,58 @@ function initializeBrandShimmer() {
 initializeBrandShimmer();
 
 function initializeTeamPortraitMotion() {
-  const portraits = document.querySelectorAll(".team-member-profile img");
+  const triggers = document.querySelectorAll(".team-portrait-trigger");
 
-  if (portraits.length === 0 || typeof window.matchMedia !== "function") {
+  if (triggers.length === 0 || typeof window.matchMedia !== "function") {
     return;
   }
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const interactionStates = new Map();
 
-  function updatePortrait(portrait) {
-    const state = interactionStates.get(portrait);
+  function updatePortrait(trigger) {
+    const state = interactionStates.get(trigger);
+    const portrait = trigger.querySelector("img");
     portrait.classList.toggle(
       "is-emphasized",
       !reducedMotion.matches && (state.isHovered || state.isFocused)
     );
   }
 
-  portraits.forEach((portrait) => {
+  triggers.forEach((trigger) => {
     const state = { isHovered: false, isFocused: false };
-    interactionStates.set(portrait, state);
+    interactionStates.set(trigger, state);
 
-    portrait.addEventListener("pointerenter", (event) => {
+    trigger.addEventListener("pointerenter", (event) => {
       if (event.pointerType !== "touch") {
         state.isHovered = true;
-        updatePortrait(portrait);
+        updatePortrait(trigger);
       }
     });
 
-    portrait.addEventListener("pointerleave", () => {
+    trigger.addEventListener("pointerleave", () => {
       state.isHovered = false;
-      updatePortrait(portrait);
+      updatePortrait(trigger);
     });
 
-    portrait.addEventListener("focus", () => {
+    trigger.addEventListener("focus", () => {
       state.isFocused = true;
-      updatePortrait(portrait);
+      updatePortrait(trigger);
     });
 
-    portrait.addEventListener("blur", () => {
+    trigger.addEventListener("blur", () => {
       state.isFocused = false;
-      updatePortrait(portrait);
+      updatePortrait(trigger);
     });
   });
 
   const handleMotionPreference = (event) => {
     if (event.matches) {
-      portraits.forEach((portrait) => {
-        portrait.classList.remove("is-emphasized");
+      triggers.forEach((trigger) => {
+        trigger.querySelector("img").classList.remove("is-emphasized");
       });
     } else {
-      portraits.forEach(updatePortrait);
+      triggers.forEach(updatePortrait);
     }
   };
 
@@ -994,3 +999,50 @@ function initializeTeamPortraitMotion() {
 }
 
 initializeTeamPortraitMotion();
+
+function initializeTeamPortraitDialog() {
+  const dialog = document.querySelector("#team-portrait-dialog");
+  const dialogImage = dialog && dialog.querySelector(".team-portrait-dialog-image");
+  const caption = dialog && dialog.querySelector("#team-portrait-caption");
+  const closeButton = dialog && dialog.querySelector(".team-portrait-dialog-close");
+
+  if (!dialog || typeof dialog.showModal !== "function" || !dialogImage || !caption || !closeButton) {
+    return;
+  }
+
+  let activeTrigger = null;
+
+  document.querySelectorAll(".team-portrait-trigger").forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const sourceImage = trigger.querySelector("img");
+      const member = trigger.closest(".team-member");
+      const name = member && member.querySelector("h3");
+
+      if (!sourceImage || !name) {
+        return;
+      }
+
+      activeTrigger = trigger;
+      dialogImage.src = sourceImage.currentSrc || sourceImage.src;
+      dialogImage.alt = translate(trigger.dataset.dialogAltKey);
+      caption.textContent = name.textContent.trim();
+      dialog.showModal();
+      closeButton.focus();
+    });
+  });
+
+  closeButton.addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) {
+      dialog.close();
+    }
+  });
+  dialog.addEventListener("close", () => {
+    if (activeTrigger && activeTrigger.isConnected) {
+      activeTrigger.focus();
+    }
+    activeTrigger = null;
+  });
+}
+
+initializeTeamPortraitDialog();

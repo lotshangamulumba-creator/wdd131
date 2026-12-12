@@ -73,15 +73,22 @@
   <div class="team-grid">
     <article class="team-member">
       <div class="team-member-profile">
-        <img
-          src="images/justin-profile.webp"
-          alt="Portrait de Mulumba Justin Célestin Stéphane"
-          data-i18n-alt="about.team.founder.alt"
-          width="768"
-          height="1024"
-          loading="lazy"
-          decoding="async"
-          tabindex="0">
+        <button
+          class="team-portrait-trigger"
+          type="button"
+          aria-haspopup="dialog"
+          aria-controls="team-portrait-dialog"
+          aria-label="Agrandir le portrait de Mulumba Justin Célestin Stéphane"
+          data-i18n-aria="about.team.portrait.open"
+          data-dialog-alt-key="about.team.founder.alt">
+          <img
+            src="images/justin-profile.webp"
+            alt=""
+            width="768"
+            height="1024"
+            loading="lazy"
+            decoding="async">
+        </button>
         <div class="team-member-content">
           <h3 data-i18n="about.team.founder.name">Mulumba Justin Célestin Stéphane</h3>
           <p class="team-role" data-i18n="about.team.founder.role">Fondateur · Développeur front-end et designer</p>
@@ -124,6 +131,20 @@
     </article>
   </div>
 </section>
+
+<dialog class="team-portrait-dialog" id="team-portrait-dialog" aria-modal="true" aria-labelledby="team-portrait-caption">
+  <button
+    class="team-portrait-dialog-close"
+    type="button"
+    aria-label="Fermer le portrait"
+    data-i18n-aria="about.team.dialog.close">
+    <span aria-hidden="true">&times;</span>
+  </button>
+  <figure>
+    <img class="team-portrait-dialog-image" src="images/justin-profile.webp" alt="" width="768" height="1024">
+    <figcaption id="team-portrait-caption"></figcaption>
+  </figure>
+</dialog>
 
 <section class="contact" id="contact" aria-labelledby="contact-title">
   <h2 id="contact-title" data-i18n="about.contact.title">Contacter EduSoft Worldwide</h2>
