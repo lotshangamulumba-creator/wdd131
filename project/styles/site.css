@@ -344,6 +344,110 @@ button:disabled {
   border-left: 5px solid var(--gold);
 }
 
+.team-section {
+  margin-block: 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-radius: 14px;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.team-heading {
+  max-width: 760px;
+  margin-bottom: 1.5rem;
+}
+
+.team-heading h2 {
+  margin-bottom: 0.6rem;
+  color: var(--white);
+}
+
+.team-heading p {
+  margin-top: 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.team-member {
+  min-width: 0;
+  padding: 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  background: var(--gold);
+  color: var(--navy);
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.22);
+}
+
+.team-member-profile {
+  display: grid;
+  grid-template-columns: 8.75rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1.35rem;
+}
+
+.team-member-profile img {
+  display: block;
+  position: relative;
+  z-index: 1;
+  width: 8.25rem;
+  height: 8.25rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 2px solid #111820;
+  outline: 1px solid #111820;
+  outline-offset: 3px;
+  background: var(--white);
+  transform: rotate(-7deg);
+  filter: grayscale(1) contrast(0.92) sepia(0.16);
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.team-member-profile img.is-emphasized {
+  z-index: 2;
+  transform: rotate(0) scale(1.05) translateY(-2px);
+  filter: none;
+  box-shadow: 0 8px 14px rgba(17, 24, 32, 0.68);
+}
+
+.team-member-profile img:focus-visible {
+  outline: 3px solid var(--white);
+  outline-offset: 4px;
+}
+
+.team-member-content {
+  min-width: 0;
+}
+
+.team-member h3 {
+  margin: 0 0 0.5rem;
+  color: var(--navy);
+  font-family: var(--heading-font);
+  font-size: clamp(1.05rem, 1.7vw, 1.3rem);
+  overflow-wrap: anywhere;
+}
+
+.team-role {
+  margin: 0;
+  color: var(--navy);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.team-photo-note {
+  margin: 0.95rem 0 0;
+  color: var(--navy);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
 .contact form {
   display: grid;
   gap: 1rem;
@@ -415,6 +519,26 @@ textarea {
   }
 }
 
+@media (max-width: 620px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-member {
+    padding: 1rem;
+  }
+
+  .team-member-profile {
+    grid-template-columns: 7.25rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .team-member-profile img {
+    width: 6.75rem;
+    height: 6.75rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .site-header.is-visible .brand-name {
     animation: none;
@@ -425,6 +549,17 @@ textarea {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .team-member-profile img,
+  .team-member-profile img.is-emphasized {
+    transform: rotate(-7deg);
+    box-shadow: none;
+  }
+
+  .team-member-profile img,
+  .team-member-profile img.is-emphasized {
+    filter: grayscale(1) contrast(0.92) sepia(0.16);
   }
 }
 .feature-search,

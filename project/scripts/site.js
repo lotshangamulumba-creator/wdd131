@@ -50,6 +50,25 @@ const siteTranslations = {
     "about.intro": "EduSoft Worldwide est une initiative logicielle consacrée aux technologies éducatives. Son premier produit, Monpilot School ERP, aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.",
     "about.mission.title": "La mission d’EduSoft Worldwide",
     "about.mission.body": "EduSoft Worldwide est mon initiative personnelle dans le domaine des technologies éducatives. Je développe Monpilot School ERP pour aider les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires. Mon objectif est de créer des outils numériques pratiques qui améliorent la gestion de l’éducation dans mon pays.",
+    "about.team.title": "L’équipe EduSoft Worldwide",
+    "about.team.intro": "Découvrez les personnes derrière le projet. Les trois photos d’équipe temporaires proviennent d’Unsplash; elles sont illustratives et ne sont pas les portraits de Mulumba Tigana, Raphael Mulumba ou James Mofelendza. Elles seront remplacées par les photos fournies.",
+    "about.team.founder.name": "Mulumba Justin Célestin Stéphane",
+    "about.team.founder.role": "Fondateur · Développeur front-end et designer",
+    "about.team.founder.description": "À la fondation d’EduSoft Worldwide, il contribue au projet par le développement front-end et le design.",
+    "about.team.founder.alt": "Portrait de Mulumba Justin Célestin Stéphane, fondateur d’EduSoft Worldwide.",
+    "about.team.cofounder.name": "Mulumba Tigana",
+    "about.team.cofounder.role": "Cofondateur · Développeur full-stack",
+    "about.team.cofounder.description": "Comme cofondateur, il contribue au projet avec son expertise de développeur full-stack.",
+    "about.team.cofounder.alt": "Portrait temporaire d’Unsplash, sans lien avec l’identité de Mulumba Tigana.",
+    "about.team.raphael.name": "Raphael Mulumba",
+    "about.team.raphael.role": "Développeur full-stack",
+    "about.team.raphael.description": "Il contribue à l’équipe dans son rôle de développeur full-stack.",
+    "about.team.raphael.alt": "Portrait temporaire d’Unsplash, sans lien avec l’identité de Raphael Mulumba.",
+    "about.team.james.name": "James Mofelendza",
+    "about.team.james.role": "Chef de produit",
+    "about.team.james.description": "Il accompagne le travail de l’équipe dans son rôle de chef de produit.",
+    "about.team.james.alt": "Portrait temporaire d’Unsplash, sans lien avec l’identité de James Mofelendza.",
+    "about.team.photo.note": "Portrait provisoire — sera remplacé par la photo fournie.",
     "about.contact.title": "Contacter EduSoft Worldwide",
     "about.contact.intro": "Vous avez une question sur Monpilot ou les technologies éducatives pour votre établissement ? Décrivez votre demande dans le formulaire ci-dessous.",
     "form.name": "Votre nom",
@@ -101,6 +120,13 @@ const siteTranslations = {
     "references.font.sora": " — Utilisée pour le texte courant et la navigation.",
     "references.original.title": "Création originale",
     "references.original.body": "L’image du logo BYU-Idaho a été fournie pour ce projet.",
+    "references.team.title": "Visuels temporaires de l’équipe",
+    "references.team.note": "Ces trois images de stock sont provisoires et ne sont pas les portraits des membres nommés. Elles ont été téléchargées depuis Unsplash puis optimisées localement.",
+    "references.team.cofounder": "Portrait temporaire de la carte Mulumba Tigana — Unsplash",
+    "references.team.raphael": "Portrait temporaire de la carte Raphael Mulumba — Unsplash",
+    "references.team.james": "Portrait temporaire de la carte James Mofelendza — Unsplash",
+    "references.team.license": "Utilisation selon la ",
+    "references.team.license.link": "licence Unsplash",
     "plan.title": "Des outils numériques pratiques pour l’éducation",
     "plan.intro": "EduSoft Worldwide présente des solutions logicielles pour l’éducation, à commencer par Monpilot School ERP, une plateforme de gestion des élèves, des notes et des dossiers scolaires.",
     "plan.name.title": "Nom du site",
@@ -190,6 +216,25 @@ const siteTranslations = {
     "about.intro": "EduSoft Worldwide is a software initiative focused on education technology. Its first product, Monpilot School ERP, helps schools organize student information, grades, and academic records.",
     "about.mission.title": "The mission of EduSoft Worldwide",
     "about.mission.body": "EduSoft Worldwide is my personal initiative in educational technology. I am developing Monpilot School ERP to help schools organize student information, grades, and academic records. My goal is to build practical digital tools that improve education management in my country.",
+    "about.team.title": "The EduSoft Worldwide team",
+    "about.team.intro": "Meet the people behind the project. The three temporary team photos come from Unsplash; they are illustrative and are not portraits of Mulumba Tigana, Raphael Mulumba, or James Mofelendza. They will be replaced with the provided photos.",
+    "about.team.founder.name": "Mulumba Justin Célestin Stéphane",
+    "about.team.founder.role": "Founder · Front-end developer and designer",
+    "about.team.founder.description": "As EduSoft Worldwide's founder, he contributes to the project through front-end development and design.",
+    "about.team.founder.alt": "Portrait of Mulumba Justin Célestin Stéphane, founder of EduSoft Worldwide.",
+    "about.team.cofounder.name": "Mulumba Tigana",
+    "about.team.cofounder.role": "Co-founder · Full-stack developer",
+    "about.team.cofounder.description": "As co-founder, he contributes to the project in his role as a full-stack developer.",
+    "about.team.cofounder.alt": "Temporary Unsplash portrait; not a photograph of Mulumba Tigana.",
+    "about.team.raphael.name": "Raphael Mulumba",
+    "about.team.raphael.role": "Full-stack developer",
+    "about.team.raphael.description": "He contributes to the team in his role as a full-stack developer.",
+    "about.team.raphael.alt": "Temporary Unsplash portrait; not a photograph of Raphael Mulumba.",
+    "about.team.james.name": "James Mofelendza",
+    "about.team.james.role": "Product Manager",
+    "about.team.james.description": "He supports the team's work in his role as Product Manager.",
+    "about.team.james.alt": "Temporary Unsplash portrait; not a photograph of James Mofelendza.",
+    "about.team.photo.note": "Temporary portrait — will be replaced with the provided photo.",
     "about.contact.title": "Contact EduSoft Worldwide",
     "about.contact.intro": "Have a question about Monpilot or education technology for your school? Tell us what you would like to know using the form below.",
     "form.name": "Your name",
@@ -241,6 +286,13 @@ const siteTranslations = {
     "references.font.sora": " — Used for body text and navigation.",
     "references.original.title": "Original Work",
     "references.original.body": "The BYU-Idaho logo image was supplied for this project.",
+    "references.team.title": "Temporary team images",
+    "references.team.note": "These three stock images are temporary and are not portraits of the named team members. They were downloaded from Unsplash and optimized locally.",
+    "references.team.cofounder": "Temporary portrait on the Mulumba Tigana card — Unsplash",
+    "references.team.raphael": "Temporary portrait on the Raphael Mulumba card — Unsplash",
+    "references.team.james": "Temporary portrait on the James Mofelendza card — Unsplash",
+    "references.team.license": "Used under the ",
+    "references.team.license.link": "Unsplash License",
     "plan.title": "Practical Digital Tools for Education",
     "plan.intro": "EduSoft Worldwide presents software solutions for education, beginning with Monpilot School ERP, a platform for managing students, grades, and academic records.",
     "plan.name.title": "Site Name",
@@ -339,6 +391,9 @@ function applyLanguage(language, persist = true) {
   });
   document.querySelectorAll("[data-i18n-content]").forEach((element) => {
     element.setAttribute("content", translate(element.dataset.i18nContent));
+  });
+  document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+    element.setAttribute("alt", translate(element.dataset.i18nAlt));
   });
   document.querySelectorAll(".language-switch").forEach((element) => {
     element.hidden = false;
@@ -644,3 +699,67 @@ function initializeBrandShimmer() {
 }
 
 initializeBrandShimmer();
+
+function initializeTeamPortraitMotion() {
+  const portraits = document.querySelectorAll(".team-member-profile img");
+
+  if (portraits.length === 0 || typeof window.matchMedia !== "function") {
+    return;
+  }
+
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const interactionStates = new Map();
+
+  function updatePortrait(portrait) {
+    const state = interactionStates.get(portrait);
+    portrait.classList.toggle(
+      "is-emphasized",
+      !reducedMotion.matches && (state.isHovered || state.isFocused)
+    );
+  }
+
+  portraits.forEach((portrait) => {
+    const state = { isHovered: false, isFocused: false };
+    interactionStates.set(portrait, state);
+
+    portrait.addEventListener("pointerenter", (event) => {
+      if (event.pointerType !== "touch") {
+        state.isHovered = true;
+        updatePortrait(portrait);
+      }
+    });
+
+    portrait.addEventListener("pointerleave", () => {
+      state.isHovered = false;
+      updatePortrait(portrait);
+    });
+
+    portrait.addEventListener("focus", () => {
+      state.isFocused = true;
+      updatePortrait(portrait);
+    });
+
+    portrait.addEventListener("blur", () => {
+      state.isFocused = false;
+      updatePortrait(portrait);
+    });
+  });
+
+  const handleMotionPreference = (event) => {
+    if (event.matches) {
+      portraits.forEach((portrait) => {
+        portrait.classList.remove("is-emphasized");
+      });
+    } else {
+      portraits.forEach(updatePortrait);
+    }
+  };
+
+  if (typeof reducedMotion.addEventListener === "function") {
+    reducedMotion.addEventListener("change", handleMotionPreference);
+  } else if (typeof reducedMotion.addListener === "function") {
+    reducedMotion.addListener(handleMotionPreference);
+  }
+}
+
+initializeTeamPortraitMotion();
