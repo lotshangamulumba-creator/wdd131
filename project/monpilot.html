@@ -1,69 +1,86 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Learn how Monpilot School ERP helps schools organize student information, grades, and academic records.">
-  <title>Monpilot School ERP | EduSoft Worldwide</title>
+  <meta name="description" content="Découvrez comment Monpilot School ERP aide les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires." data-i18n-content="meta.product">
+  <title data-i18n="title.product">Monpilot School ERP | EduSoft Worldwide</title>
   <link rel="stylesheet" href="styles/site.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&amp;family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <script src="scripts/site.js" defer></script>
 </head>
-<body>
+<body data-page="product">
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="https://school-manager-system-production.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Monpilot School ERP in a new tab">
+      <a class="brand" href="https://school-manager-system-production.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Monpilot School ERP dans un nouvel onglet" data-i18n-aria="brand.aria">
         <span class="brand-name">MONPILOT</span>
         <span class="brand-subtitle">SCHOOL ERP</span>
       </a>
-      <nav aria-label="Main navigation">
+      <nav aria-label="Navigation principale" data-i18n-aria="nav.aria">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="monpilot.html" aria-current="page">Monpilot School ERP</a></li>
-          <li><a href="about.html">About / Contact</a></li>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="monpilot.html" aria-current="page" data-i18n="nav.product">Monpilot School ERP</a></li>
+          <li><a href="about.html" data-i18n="nav.contact">À propos / Contact</a></li>
         </ul>
       </nav>
+      <div class="language-switch" role="group" aria-label="Choisir la langue" data-i18n-aria="language.label" hidden>
+        <button type="button" data-language="fr" aria-label="Afficher le site en français" data-i18n-aria="language.fr" aria-pressed="true" lang="fr">FR</button>
+        <button type="button" data-language="en" aria-label="Display the website in English" data-i18n-aria="language.en" aria-pressed="false" lang="en">EN</button>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="product-hero" aria-labelledby="product-title">
-  <p class="eyebrow">EduSoft Worldwide product</p>
+  <p class="eyebrow" data-i18n="product.eyebrow">Un produit EduSoft Worldwide</p>
   <h1 id="product-title">Monpilot School ERP</h1>
-  <p>
-    Monpilot is designed to help schools organize student information,
-    grades, and academic records.
+  <p data-i18n="product.intro">
+    Monpilot aide les établissements à organiser les informations sur les élèves,
+    les notes et les dossiers scolaires.
   </p>
-  <a class="button" href="https://school-manager-system-production.up.railway.app/" target="_blank" rel="noopener noreferrer">Open Monpilot School ERP</a>
+  <a class="button" href="https://school-manager-system-production.up.railway.app/" target="_blank" rel="noopener noreferrer" data-i18n="product.open">Ouvrir Monpilot School ERP</a>
 </section>
 
 <section class="product-features" aria-labelledby="product-features-title">
-  <h2 id="product-features-title">Manage essential academic information</h2>
+  <h2 id="product-features-title" data-i18n="product.features.title">Gérez les informations scolaires essentielles</h2>
         <div class="feature-search">
-  <label for="feature-search">Search product areas</label>
+  <label for="feature-search" data-i18n="product.search.label">Rechercher dans les fonctionnalités</label>
   <input
     type="search"
     id="feature-search"
     name="feature-search"
-    placeholder="For example, grades">
+    placeholder="Par exemple, les notes" data-i18n-placeholder="product.search.placeholder">
 </div>
 
-<div class="feature-grid" id="feature-list" aria-live="polite"></div>
+<div class="feature-grid" id="feature-list" aria-live="polite">
+  <article class="feature-card">
+    <h3 data-i18n="feature.students.title">Informations sur les élèves</h3>
+    <p data-i18n="home.feature.students">Centralisez les informations sur les élèves dans un système de gestion scolaire.</p>
+  </article>
+  <article class="feature-card">
+    <h3 data-i18n="feature.grades.title">Notes</h3>
+    <p data-i18n="home.feature.grades">Gérez les notes parmi les dossiers scolaires de votre établissement.</p>
+  </article>
+  <article class="feature-card">
+    <h3 data-i18n="feature.records.title">Dossiers scolaires</h3>
+    <p data-i18n="home.feature.records">Organisez les dossiers scolaires qui accompagnent le parcours des élèves.</p>
+  </article>
+</div>
 </section>
 
 <section class="product-cta" aria-labelledby="product-cta-title">
-  <h2 id="product-cta-title">Learn more about Monpilot</h2>
-  <p>Contact EduSoft Worldwide with questions about the product.</p>
-  <a class="button" href="about.html">About and Contact</a>
+  <h2 id="product-cta-title" data-i18n="product.cta.title">En savoir plus sur Monpilot</h2>
+  <p data-i18n="product.cta.body">Contactez EduSoft Worldwide si vous avez des questions sur le produit.</p>
+  <a class="button" href="about.html" data-i18n="product.cta.link">À propos et contact</a>
 </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>EduSoft Worldwide</p>
-      <a href="references.html">References</a>
+      <p data-i18n="footer.site">EduSoft Worldwide</p>
+      <a href="references.html" data-i18n="footer.references">Références</a>
     </div>
   </footer>
 </body>

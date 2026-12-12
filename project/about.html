@@ -1,89 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Learn about EduSoft Worldwide and get in touch about education technology.">
-  <title>About and Contact | EduSoft Worldwide</title>
+  <meta name="description" content="Découvrez EduSoft Worldwide et contactez-nous au sujet des technologies éducatives." data-i18n-content="meta.about">
+  <title data-i18n="title.about">À propos et contact | EduSoft Worldwide</title>
   <link rel="stylesheet" href="styles/site.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&amp;family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <script src="scripts/site.js" defer></script>
 </head>
-<body>
+<body data-page="about">
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="https://school-manager-system-production.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Monpilot School ERP in a new tab">
+      <a class="brand" href="https://school-manager-system-production.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Monpilot School ERP dans un nouvel onglet" data-i18n-aria="brand.aria">
         <span class="brand-name">MONPILOT</span>
         <span class="brand-subtitle">SCHOOL ERP</span>
       </a>
-      <nav aria-label="Main navigation">
+      <nav aria-label="Navigation principale" data-i18n-aria="nav.aria">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="monpilot.html">Monpilot School ERP</a></li>
-          <li><a href="about.html" aria-current="page">About / Contact</a></li>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="monpilot.html" data-i18n="nav.product">Monpilot School ERP</a></li>
+          <li><a href="about.html" aria-current="page" data-i18n="nav.contact">À propos / Contact</a></li>
         </ul>
       </nav>
+      <div class="language-switch" role="group" aria-label="Choisir la langue" data-i18n-aria="language.label" hidden>
+        <button type="button" data-language="fr" aria-label="Afficher le site en français" data-i18n-aria="language.fr" aria-pressed="true" lang="fr">FR</button>
+        <button type="button" data-language="en" aria-label="Display the website in English" data-i18n-aria="language.en" aria-pressed="false" lang="en">EN</button>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="about-intro" aria-labelledby="about-title">
-  <h1 id="about-title">About EduSoft Worldwide</h1>
-  <p>
-    EduSoft Worldwide is a software initiative focused on education
-    technology. It begins with Monpilot School ERP, designed to help
-    schools organize student information, grades, and academic records.
+  <h1 id="about-title" data-i18n="about.title">À propos d’EduSoft Worldwide</h1>
+  <p data-i18n="about.intro">
+    EduSoft Worldwide est une initiative logicielle consacrée aux technologies éducatives.
+    Son premier produit, Monpilot School ERP, aide les établissements à organiser les informations sur les élèves,
+    les notes et les dossiers scolaires.
   </p>
 </section>
 
 <section class="mission" aria-labelledby="mission-title">
-  <h2 id="mission-title">Why EduSoft Worldwide</h2>
-  <p>
-    EduSoft Worldwide is my personal initiative in educational technology.
-    I am developing Monpilot School ERP to help schools organize student information, grades, and academic records.
-    My goal is to build practical digital tools that improve education management in my country.
+  <h2 id="mission-title" data-i18n="about.mission.title">La mission d’EduSoft Worldwide</h2>
+  <p data-i18n="about.mission.body">
+    EduSoft Worldwide est mon initiative personnelle dans le domaine des technologies éducatives.
+    Je développe Monpilot School ERP pour aider les établissements à organiser les informations sur les élèves, les notes et les dossiers scolaires.
+    Mon objectif est de créer des outils numériques pratiques qui améliorent la gestion de l’éducation dans mon pays.
   </p>
 </section>
 
 <section class="contact" aria-labelledby="contact-title">
-  <h2 id="contact-title">Contact EduSoft Worldwide</h2>
-  <p>Have a question about Monpilot or education technology for your school? Use the form below to tell me what you would like to know.</p>
+  <h2 id="contact-title" data-i18n="about.contact.title">Contacter EduSoft Worldwide</h2>
+  <p data-i18n="about.contact.intro">Vous avez une question sur Monpilot ou les technologies éducatives pour votre établissement ? Décrivez votre demande dans le formulaire ci-dessous.</p>
        <form id="contact-form" method="post">
   <div class="form-group">
-    <label for="full-name">Your name</label>
-    <input type="text" id="full-name" name="name" minlength="2" maxlength="100" required>
+    <label for="full-name" data-i18n="form.name">Votre nom</label>
+    <input type="text" id="full-name" name="name" minlength="2" maxlength="100" required autocomplete="name" data-i18n-placeholder="form.name.placeholder" placeholder="Saisissez votre nom">
   </div>
 
   <div class="form-group">
-    <label for="email">Email address</label>
-    <input type="email" id="email" name="email" maxlength="254" required>
+    <label for="email" data-i18n="form.email">Adresse e-mail</label>
+    <input type="email" id="email" name="email" maxlength="254" required autocomplete="email" data-i18n-placeholder="form.email.placeholder" placeholder="nom@exemple.com">
   </div>
 
   <div class="form-group">
-    <label for="school">School or organization</label>
-    <input type="text" id="school" name="school" minlength="2" maxlength="150" required>
+    <label for="school" data-i18n="form.school">Établissement ou organisation</label>
+    <input type="text" id="school" name="school" minlength="2" maxlength="150" required autocomplete="organization" data-i18n-placeholder="form.school.placeholder" placeholder="Nom de votre établissement">
   </div>
 
   <div class="form-group">
-    <label for="role">Your role</label>
+    <label for="role" data-i18n="form.role">Votre fonction</label>
     <select id="role" name="role" required>
-      <option value="" disabled selected>Select your role</option>
-      <option value="school-owner">School owner</option>
-      <option value="principal">Principal</option>
-      <option value="administrator">Administrator</option>
-      <option value="teacher">Teacher</option>
-      <option value="other">Other</option>
+      <option value="" disabled selected data-i18n="form.role.choose">Choisissez votre fonction</option>
+      <option value="school-owner" data-i18n="form.role.owner">Propriétaire d’établissement</option>
+      <option value="principal" data-i18n="form.role.principal">Directeur ou directrice</option>
+      <option value="administrator" data-i18n="form.role.administrator">Administrateur ou administratrice</option>
+      <option value="teacher" data-i18n="form.role.teacher">Enseignant ou enseignante</option>
+      <option value="other" data-i18n="form.role.other">Autre</option>
     </select>
   </div>
 
   <div class="form-group">
-    <label for="message">How can EduSoft Worldwide help?</label>
-    <textarea id="message" name="message" rows="5" minlength="10" maxlength="5000" required></textarea>
+    <label for="message" data-i18n="form.message">Comment EduSoft Worldwide peut-il vous aider ?</label>
+    <textarea id="message" name="message" rows="5" minlength="10" maxlength="5000" required data-i18n-placeholder="form.message.placeholder" placeholder="Décrivez votre demande (10 caractères minimum)"></textarea>
   </div>
 
-  <button type="submit">Send inquiry</button>
+  <button type="submit" data-i18n="form.submit">Envoyer la demande</button>
 </form>
 
 <p id="form-feedback" aria-live="polite" role="status"></p>
@@ -92,8 +96,8 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>EduSoft Worldwide</p>
-      <a href="references.html">References</a>
+      <p data-i18n="footer.site">EduSoft Worldwide</p>
+      <a href="references.html" data-i18n="footer.references">Références</a>
     </div>
   </footer>
 </body>
